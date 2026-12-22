@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Zeus XP — Free Fire Normal y MAX</title>
+<meta name="description" content="Panel legal de entrenamiento, sensibilidad, DPI, HUD y consejos para Free Fire Normal y Free Fire MAX." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --fd:'Barlow Condensed',system-ui,sans-serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,monospace;
+  --bg:#060b14;--el:#0c1424;--sf:#0f192d;--sfh:#15233d;--soft:rgba(59,130,246,.1);
+  --bd:rgba(148,163,184,.16);--bds:rgba(59,130,246,.45);
+  --ink:#f1f5f9;--in2:#cbd5e1;--mut:#94a3b8;
+  --ac:#3b82f6;--acs:#60a5fa;--act:#fff;--glow:rgba(59,130,246,.28);--rgb:59,130,246;
+}
+body[data-mode="max"]{
+  --bg:#0b0905;--el:#141009;--sf:#1a150b;--sfh:#241d10;--soft:rgba(234,179,8,.1);
+  --bd:rgba(214,194,140,.18);--bds:rgba(234,179,8,.48);
+  --ink:#faf6eb;--in2:#e2d8bd;--mut:#b0a282;
+  --ac:#eab308;--acs:#facc15;--act:#0f0b04;--glow:rgba(234,179,8,.28);--rgb:234,179,8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:var(--fb);background:var(--bg);color:var(--ink);line-height:1.5;min-height:100vh;padding-bottom:74px;transition:background .22s,color .22s}
+@media(min-width:768px){body{padding-bottom:0}}
+button,input,textarea{font-family:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none;touch-action:manipulation}
+a{color:inherit;text-decoration:none}
+.tab{font-family:var(--fm);font-variant-numeric:tabular-nums}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+@media(min-width:768px){.wrap{padding:0 28px}}
+.top{position:sticky;top:0;z-index:40;height:54px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:var(--fd);font-size:1.7rem;font-weight:800;letter-spacing:.06em;white-space:nowrap}
+.brand span{color:var(--acs)}
+.nav{display:none;gap:24px;font-size:.9rem;font-weight:600;color:var(--mut)}
+@media(min-width:768px){.nav{display:flex}}
+.nav a:hover{color:var(--ink)}
+.cta-sm{height:38px;padding:0 15px;border-radius:10px;background:var(--ac);color:var(--act);font-size:.84rem;font-weight:700;white-space:nowrap}
+.hero{padding:26px 0 32px;border-bottom:1px solid var(--bd);background:radial-gradient(circle at 82% 18%,rgba(var(--rgb),.22),transparent 46%),radial-gradient(circle at 12% 80%,rgba(var(--rgb),.08),transparent 40%),var(--bg)}
+.hgrid{display:grid;gap:22px}
+@media(min-width:920px){.hgrid{grid-template-columns:1.15fr .85fr;align-items:center;gap:36px}}
+.hbrand{display:flex;align-items:center;gap:16px}
+.logo{width:76px;height:76px;border-radius:18px;border:1px solid var(--bds);background:#070b14;display:grid;place-items:center;flex-shrink:0;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.kick{font-size:.8rem;font-weight:700;color:var(--acs);margin-bottom:4px}
+h1{font-family:var(--fd);font-size:clamp(2.3rem,6vw,3.9rem);font-weight:800;line-height:.96}
+h1 span{color:var(--acs)}
+.sub{margin-top:10px;color:var(--in2);font-size:.95rem;max-width:56ch}
+.meta{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;color:var(--mut)}
+.mpanel,.card{background:var(--el);border:1px solid var(--bd);border-radius:18px;padding:18px}
+@media(min-width:768px){.card{padding:22px}}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.mbtn{min-height:74px;border-radius:14px;border:1px solid var(--bd);background:var(--sf);padding:12px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;transition:transform .15s,box-shadow .2s,background .2s}
+.mbtn:active{transform:scale(.97)}
+.mbtn b{font-family:var(--fd);font-size:1.4rem;letter-spacing:.04em;line-height:1}
+.mbtn small{font-size:.76rem;color:var(--mut)}
+.mbtn[data-m="normal"].on{background:linear-gradient(145deg,#1d4ed8,#2563eb);border-color:#60a5fa;color:#fff;box-shadow:0 10px 24px rgba(37,99,235,.35)}
+.mbtn[data-m="normal"].on small{color:#dbeafe}
+.mbtn[data-m="max"].on{background:linear-gradient(145deg,#ca8a04,#eab308);border-color:#fde047;color:#0f0b04;box-shadow:0 10px 24px rgba(234,179,8,.32)}
+.mbtn[data-m="max"].on small{color:#2c2105}
+.mstat{display:flex;justify-content:space-between;gap:8px;font-size:.76rem;color:var(--mut);margin-top:10px}
+section.sec{padding:36px 0;border-bottom:1px solid var(--bd);scroll-margin-top:60px}
+.sh{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+@media(min-width:768px){.sh.row{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:20px}}
+h2{font-family:var(--fd);font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;line-height:1.05}
+.sd{font-size:.92rem;color:var(--mut);max-width:60ch}
+.g2{display:grid;gap:16px}
+@media(min-width:900px){.g2.sens{grid-template-columns:1.35fr .65fr}.g2.dpi{grid-template-columns:.95fr 1.05fr}.g2.hud{grid-template-columns:1.4fr .6fr}.g2.tr{grid-template-columns:.82fr 1.18fr}}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.sbtn{min-height:42px;padding:0 15px;border-radius:11px;border:1px solid var(--bd);background:var(--sf);color:var(--in2);font-size:.84rem;font-weight:600;white-space:nowrap}
+.sbtn.on{background:var(--ac);border-color:var(--acs);color:var(--act)}
+.sl{padding:14px 0;border-bottom:1px solid var(--bd)}
+.sl:last-child{border-bottom:none;padding-bottom:0}
+.sltop{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
+.sltop b{font-size:.95rem}.sltop small{color:var(--mut);margin-left:6px;font-size:.78rem}
+.slval{font-size:1.4rem;font-weight:700;color:var(--acs)}
+.slctl{display:grid;grid-template-columns:44px 1fr 44px;gap:10px;align-items:center}
+.step{width:44px;height:44px;border-radius:11px;background:var(--sf);border:1px solid var(--bd);font-size:1.25rem;font-weight:700}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:99px;background:linear-gradient(to right,var(--ac) var(--p,50%),rgba(148,163,184,.22) var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--acs);border:3px solid var(--el);box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.posg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.pbtn{min-height:42px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);font-size:.82rem;font-weight:600;color:var(--in2)}
+.pbtn.on{background:var(--soft);border-color:var(--acs);color:var(--acs)}
+.kv{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--bd);font-size:.9rem}
+.kv:last-child{border-bottom:none}.kv span{color:var(--mut)}
+.btns{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.bp,.bs,.bg{width:100%;min-height:48px;padding:0 16px;border-radius:13px;font-size:.92rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.bp{background:var(--ac);color:var(--act);box-shadow:0 8px 20px var(--glow)}
+.bs{background:var(--sf);color:var(--ink);border:1px solid var(--bds)}
+.bg{min-height:42px;color:var(--mut);border:1px solid var(--bd);font-size:.84rem}
+.inp{width:100%;min-height:46px;padding:0 14px;border-radius:11px;border:1px solid var(--bd);background:var(--sf);font-size:.94rem}
+.dlist{max-height:270px;overflow-y:auto;margin-top:10px;border-top:1px solid var(--bd)}
+.ditem{width:100%;min-height:52px;padding:8px 6px;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;border-bottom:1px solid var(--bd)}
+.ditem.on{background:var(--soft)}
+.ditem small{display:block;color:var(--mut);font-size:.76rem}
+.ditem strong{color:var(--acs);font-size:.88rem;white-space:nowrap}
+.dcmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.dbox{padding:16px;border-radius:14px;border:1px solid var(--bd);background:var(--sf)}
+.dbox.on{border-color:var(--acs);background:var(--soft)}
+.dbox small{display:block;color:var(--mut);font-size:.78rem;margin-bottom:4px}
+.dbox b{font-size:2.3rem;line-height:1}
+.dbox.on b{color:var(--acs)}
+.notes{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:.88rem;color:var(--in2)}
+.notes li{padding-top:8px;border-top:1px solid var(--bd)}
+.hscr{width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--bds);background:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px) 0 0/12.5% 25%,linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px) 0 0/12.5% 25%,radial-gradient(circle,rgba(var(--rgb),.16),rgba(0,0,0,.7) 75%);position:relative;overflow:hidden}
+.ret{position:absolute;left:50%;top:48%;width:22px;height:22px;transform:translate(-50%,-50%);border:1.5px solid rgba(255,255,255,.35);border-radius:50%;pointer-events:none}
+.hb{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:1.5px solid rgba(255,255,255,.55);background:rgba(15,23,42,.78);color:#fff;font-size:clamp(.58rem,1.4vw,.76rem);font-weight:700;line-height:1.05;padding:2px}
+.hb.fire{border-color:var(--acs);background:rgba(var(--rgb),.32)}
+.hb.sel{transform:translate(-50%,-50%) scale(1.12);background:var(--ac);color:var(--act);border-color:var(--acs);box-shadow:0 0 0 5px var(--glow);z-index:2}
+.tcard{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.ring{position:relative;width:196px;height:196px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.rt{fill:none;stroke:rgba(148,163,184,.18);stroke-width:10}
+.rp{fill:none;stroke:var(--acs);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .25s linear}
+.rc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.rc b{font-size:2.6rem;line-height:1}.rc span{font-size:.78rem;color:var(--mut);max-width:130px}
+.tctl{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.tctl .s2{grid-column:span 2}
+.dr{display:grid;grid-template-columns:42px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--bd);align-items:start}
+.dr:last-child{border-bottom:none}
+.dr.cur .dt{color:var(--acs)}
+.dck{width:42px;height:42px;border-radius:11px;border:1px solid var(--bd);background:var(--sf);font-weight:700}
+.dck.done{background:var(--ac);border-color:var(--acs);color:var(--act)}
+.dt{font-weight:700;font-size:.96rem;text-align:left}
+.dr p{font-size:.85rem;color:var(--in2);margin-top:3px}.dr small{display:block;font-size:.78rem;color:var(--mut);margin-top:4px}
+.tgrid{display:grid;gap:14px;margin-top:16px}
+@media(min-width:720px){.tgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1060px){.tgrid{grid-template-columns:repeat(3,1fr)}}
+.tcard2{background:var(--el);border:1px solid var(--bd);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.tcard2 h3{font-family:var(--fd);font-size:1.4rem;line-height:1.1}
+.tcard2 p{font-size:.88rem;color:var(--in2)}
+.tcard2 .tm{margin-top:auto;padding-top:10px;border-top:1px solid var(--bd);font-size:.82rem;color:var(--mut)}
+footer{padding:24px 0 32px;font-size:.82rem;color:var(--mut)}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:40;height:58px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--bd);display:grid;grid-template-columns:repeat(5,1fr)}
+@media(min-width:768px){.bnav{display:none}}
+.bnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.68rem;font-weight:600;color:var(--mut)}
+.bnav a:hover{color:var(--acs)}
+.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.msheet{width:100%;max-width:480px;background:var(--el);border:1px solid var(--bds);border-radius:20px;padding:20px}
+.msheet textarea{width:100%;min-height:190px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);padding:12px;font-family:var(--fm);font-size:.78rem;margin:12px 0}
+.toast{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:var(--ink);color:#090d16;padding:10px 16px;border-radius:11px;font-size:.85rem;font-weight:700;z-index:80;display:none}
+.toast.open{display:block}
+</style>
+</head>
+<body data-mode="normal">
+<header class="top"><div class="wrap">
+  <a href="#top" class="brand">ZEUS <span>XP</span></a>
+  <nav class="nav">
+    <a href="#sensi">Sensibilidad</a><a href="#dpi">DPI</a><a href="#hud">HUD</a><a href="#entrenar">Entrenamiento</a><a href="#consejos">Consejos</a>
+  </nav>
+  <button class="cta-sm" id="btnShareTop">Compartir</button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hgrid">
+  <div>
+    <div class="hbrand">
+      <div class="logo">
+        <svg viewBox="0 0 64 64" width="56" height="56" aria-label="Zeus XP">
+          <path d="M32 4 56 17v30L32 60 8 47V17z" fill="#0d1320" stroke="#3b82f6" stroke-width="2.5"/>
+          <path d="M32 4 56 17v30L32 60" fill="none" stroke="#eab308" stroke-width="2.5"/>
+          <path d="M36 11 19 35h11l-3 18 18-24H34z" fill="url(#zx)"/>
+          <defs><linearGradient id="zx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset=".5" stop-color="#3b82f6"/><stop offset=".51" stop-color="#eab308"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
+        </svg>
+      </div>
+      <div>
+        <div class="kick">Panel legal de entrenamiento y configuración</div>
+        <h1>ZEUS <span>XP</span> · <span id="heroMode">Free Fire Normal</span></h1>
+      </div>
+    </div>
+    <p class="sub" id="heroSub">Respuesta ágil y control estable para levantar mira en equipos de gama baja, media y alta.</p>
+    <div class="meta"><span>Sin aimbot</span>·<span>Sin auto-headshot</span>·<span>No modifica el juego</span>·<span>Perfiles separados</span></div>
+  </div>
+  <div class="mpanel">
+    <div style="display:flex;justify-content:space-between;font-size:.82rem;color:var(--mut)"><span>Elige tu versión</span><strong id="modeLbl" style="color:var(--acs)">Free Fire Normal</strong></div>
+    <div class="mgrid">
+      <button class="mbtn on" data-m="normal"><b>FREE FIRE NORMAL</b><small>Azul · Perfil propio</small></button>
+      <button class="mbtn" data-m="max"><b>FREE FIRE MAX</b><small>Dorado · Perfil propio</small></button>
+    </div>
+    <div class="mstat" id="mStat"></div>
+  </div>
+</div></section>
+
+<section class="sec" id="sensi"><div class="wrap">
+  <div class="sh row"><div><div class="kick">Configuración independiente</div><h2 id="sensH">Sensibilidad · Free Fire Normal</h2><p class="sd" id="sensNote"></p></div><div class="seg" id="presets"></div></div>
+  <div class="g2 sens">
+    <div class="card" id="sliders"></div>
+    <div class="card">
+      <h3 style="font-family:var(--fd);font-size:1.5rem">Resumen activo</h3>
+      <div id="sumKv" style="margin-top:8px"></div>
+      <div class="btns">
+        <button class="bp" id="btnSave">Guardar mi configuración de Normal</button>
+        <button class="bs" id="btnShare">Compartir mi sensibilidad</button>
+        <button class="bg" id="btnSaveOther">Guardar también la otra versión</button>
+        <button class="bg" id="btnReset">Restablecer valores base</button>
+      </div>
+      <div id="savedInfo" style="margin-top:10px;font-size:.8rem;color:var(--mut)"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="dpi"><div class="wrap">
+  <div class="sh"><div class="kick">Ajuste seguro por equipo</div><h2>DPI recomendado según tu celular</h2><p class="sd">Valores diferentes para Free Fire Normal y Free Fire MAX.</p></div>
+  <div class="g2 dpi">
+    <div class="card">
+      <label style="display:block;font-size:.84rem;font-weight:600;margin-bottom:6px">Busca tu marca o modelo</label>
+      <input type="search" id="dSearch" class="inp" placeholder="Samsung, Xiaomi, Poco, Motorola, iPhone..." />
+      <div class="dlist" id="dList"></div>
+    </div>
+    <div class="card">
+      <h3 id="dTitle" style="font-family:var(--fd);font-size:1.85rem"></h3>
+      <small id="dMeta" style="color:var(--mut)"></small>
+      <div class="dcmp" id="dCmp"></div>
+      <ul class="notes" id="dNotes"></ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="hud"><div class="wrap">
+  <div class="sh row"><div><div class="kick">Acomodo ergonómico</div><h2>Diseños de HUD / Botones</h2><p class="sd">Compatibles con Normal y MAX. Toca cualquier botón para ver sus detalles.</p></div>
+    <div class="seg"><button class="sbtn on" data-hud="2">2 dedos</button><button class="sbtn" data-hud="3">3 dedos</button><button class="sbtn" data-hud="4">4 dedos</button></div>
+  </div>
+  <div class="g2 hud">
+    <div class="card"><h3 id="hTitle" style="font-family:var(--fd);font-size:1.5rem"></h3><p id="hDesc" class="sd" style="margin:4px 0 14px"></p><div class="hscr" id="hCanvas"></div></div>
+    <div class="card"><div id="hDetail"></div><div class="btns"><button class="bs" id="btnCopyHud">Copiar guía de este HUD</button></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="entrenar"><div class="wrap">
+  <div class="sh row"><div><div class="kick">Práctica legal diaria</div><h2 id="trTitle">Rutina de 10 minutos · Normal</h2><p class="sd">Levantamiento de mira y control de retroceso por versión.</p></div><strong id="trDone" style="color:var(--acs);font-size:.9rem"></strong></div>
+  <div class="g2 tr">
+    <div class="card tcard">
+      <div class="ring">
+        <svg viewBox="0 0 210 210"><circle class="rt" cx="105" cy="105" r="92"/><circle class="rp" id="rp" cx="105" cy="105" r="92" stroke-dasharray="578.05" stroke-dashoffset="0"/></svg>
+        <div class="rc"><b class="tab" id="tDig">02:00</b><span id="tPh"></span></div>
+      </div>
+      <div class="tctl">
+        <button class="bp s2" id="tGo">Iniciar ejercicio</button>
+        <button class="bs" id="tNext">Siguiente</button>
+        <button class="bg" id="tRst">Reiniciar</button>
+      </div>
+    </div>
+    <div class="card" id="drills"></div>
+  </div>
+</div></section>
+
+<section class="sec" id="consejos"><div class="wrap">
+  <div class="sh row"><div><div class="kick">Juego limpio</div><h2>Consejos sin hacks</h2><p class="sd">Cómo pegar capa, rushear y posicionarte mejor en el modo activo.</p></div>
+    <div class="seg"><button class="sbtn on" data-tf="all">Todos</button><button class="sbtn" data-tf="capa">Pegar capa</button><button class="sbtn" data-tf="rush">Rush</button><button class="sbtn" data-tf="pos">Posicionamiento</button></div>
+  </div>
+  <div class="tgrid" id="tips"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px"><span>Zeus XP · Panel legal de entrenamiento.</span><span>Sin diamantes, hacks ni modificación del juego.</span></div></footer>
+
+<nav class="bnav"><a href="#sensi">Sensi</a><a href="#dpi">DPI</a><a href="#hud">HUD</a><a href="#entrenar">Entrenar</a><a href="#consejos">Consejos</a></nav>
+
+<div class="modal" id="modal"><div class="msheet">
+  <div style="display:flex;justify-content:space-between;align-items:center"><h3 style="font-family:var(--fd);font-size:1.6rem">Compartir mi sensibilidad</h3><button class="step" id="mClose" aria-label="Cerrar">×</button></div>
+  <textarea id="mTxt" readonly></textarea>
+  <div class="btns" style="margin-top:0">
+    <button class="bp" id="mCopy">Copiar sensibilidad</button>
+    <button class="bs" id="mLink">Copiar enlace cargable</button>
+    <button class="bg" id="mNat">Compartir en WhatsApp / Apps</button>
+  </div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const META={normal:{t:'Free Fire Normal',s:'Normal',d:'Respuesta ágil y control estable para levantar mira.',e:'Ajustada para el toque clásico de Free Fire Normal.'},max:{t:'Free Fire MAX',s:'MAX',d:'Precisión fina y control de retroceso para animaciones HD.',e:'Ajustada para Free Fire MAX con compensación en General y Punto Rojo.'}};
+const FIELDS=[['general','Sensibilidad General',0,200,''],['redDot','Punto Rojo',0,200,''],['scope2x','Mira x2',0,200,''],['scope4x','Mira x4',0,200,''],['sniper','Mira Francotirador',0,200,''],['freeLook','Cámara Libre',0,200,''],['fireButton','Botón de Disparo',35,85,'%']];
+const DEF={normal:{general:186,redDot:168,scope2x:156,scope4x:142,sniper:82,freeLook:145,fireButton:46,pos:'Media',p:'eq'},max:{general:194,redDot:176,scope2x:162,scope4x:148,sniper:88,freeLook:152,fireButton:42,pos:'Baja',p:'eq'}};
+const PRES={normal:{eq:['Equilibrada',DEF.normal],rush:['Rush corta',{general:198,redDot:184,scope2x:164,scope4x:144,sniper:78,freeLook:160,fireButton:44,pos:'Baja'}],pre:['Larga',{general:174,redDot:156,scope2x:152,scope4x:148,sniper:92,freeLook:132,fireButton:52,pos:'Media'}]},max:{eq:['Equilibrada',DEF.max],rush:['Rush corta',{general:200,redDot:192,scope2x:172,scope4x:152,sniper:82,freeLook:168,fireButton:39,pos:'Baja'}],pre:['Larga',{general:182,redDot:164,scope2x:160,scope4x:154,sniper:98,freeLook:138,fireButton:48,pos:'Media'}]}};
+const DPI=[
+  ['sam-a14','Samsung','Galaxy A14 / A15','Baja',620,680,720,'Puntero al 80% y animaciones 0.5x.'],
+  ['sam-a34','Samsung','Galaxy A34 / A35','Media',580,640,760,'Activa 120 Hz solo si no calienta.'],
+  ['sam-a54','Samsung','Galaxy A54 / A55','Media',600,660,800,'Desactiva sensibilidad táctil extra.'],
+  ['sam-s24','Samsung','Galaxy S23 / S24','Alta',540,590,820,'Gráficos estándar/ultra con FPS estables.'],
+  ['xia-rn13','Xiaomi','Redmi Note 12 / 13','Media',640,700,780,'Game Turbo en sensibilidad media-alta.'],
+  ['xia-px6','Xiaomi','Poco X6 / F5 / F6','Alta',580,640,800,'Evita pasar de 760 DPI para mayor control.'],
+  ['xia-13c','Xiaomi','Redmi 12 / 13C','Baja',680,720,740,'Cierra apps en segundo plano en MAX.'],
+  ['mot-g54','Motorola','Moto G54 / G84','Media',620,680,760,'Ahorro de batería apagado al jugar.'],
+  ['mot-e40','Motorola','Edge 40 / 50','Alta',560,620,800,'Usa Modo Juego con respuesta equilibrada.'],
+  ['inf-h40','Infinix','Hot 40 / Note 30 / 40','Media',650,710,760,'Desactiva gestos de 3 dedos en partida.'],
+  ['tec-s20','Tecno','Spark 20 / Pova 5','Media',640,700,750,'Activa Panther Engine y animaciones 0.5x.'],
+  ['rea-c55','Realme','Realme C55 / C67','Media',630,690,760,'Mantén ancho mínimo debajo de 760.'],
+  ['opp-a58','Oppo','Oppo A58 / Reno 10','Media',610,670,780,'Modo rendimiento equilibrado.'],
+  ['ios','Apple','iPhone 11–15 (iOS)','iOS',120,120,120,'Usa Control por botón → Velocidad del cursor 120 (Refinado).',1],
+  ['gen-l','Genérico','Otro celular Gama Baja','Baja',660,700,720,'Prioriza FPS antes que DPI alto.'],
+  ['gen-m','Genérico','Otro celular Gama Media','Media',600,660,760,'Si pasa la cabeza, baja 30 DPI.'],
+  ['gen-h','Genérico','Otro celular Gama Alta','Alta',550,600,800,'DPI moderado da más precisión constante.']
+];
+const HUD={
+  2:{t:'2 dedos (Clásico)',d:'Comodidad total para dominar el levantamiento en J.',b:[['joy','Mover',16,74,68,45,'Pulgar izq.','Compacto para girar rápido.'],['wall','Pared',12,47,46,75,'Pulgar izq.','Pared rápida tras disparar.'],['fire','Disparo',83,70,58,80,'Pulgar der.','Deja espacio libre arriba para levantar mira.',1],['scope','Mira',92,43,46,75,'Pulgar der.','Al alcance para zoom medio.'],['jump','Saltar',93,61,44,72,'Pulgar der.','Enlaza salto + escopeta.'],['crouch','Agachar',74,84,46,75,'Pulgar der.','Ideal para pared agachado.'],['wp','Armas',84,15,52,85,'Pulgar der.','Cambio limpio entre disparos.']]},
+  3:{t:'3 dedos (Táctico)',d:'Añade índice izquierdo para disparar mientras miras.',b:[['fireL','Disp. I',14,20,54,78,'Índice izq.','Dispara sin soltar cámara.',1],['joy','Mover',16,74,66,40,'Pulgar izq.','Opacidad baja para mejor vista.'],['wall','Pared',25,44,48,82,'Pulgar izq.','Rápida tras soltar disparo izq.'],['fire','Disp. D',82,71,56,80,'Pulgar der.','Botón principal para subir mira.',1],['crouch','Agachar',71,84,46,78,'Pulgar der.','Combo disparo + agachar + pared.'],['jump','Saltar',92,58,46,75,'Pulgar der.','Giros en espacios abiertos.'],['scope','Mira',92,38,46,76,'Pulgar der.','Quick-scope junto al disparo izq.'],['wp','Armas',84,15,54,88,'Pulgar der.','Tamaño cómodo para no fallar.']]},
+  4:{t:'4 dedos (Competitivo)',d:'Control total de movimiento, agache, mira y pared.',b:[['fireL','Disp. I',14,19,54,80,'Índice izq.','Dispara sin frenar puntería.',1],['swap','Cambio',26,20,44,78,'Índice izq.','Cambio rápido M1887 / AWM.'],['joy','Mover',16,74,62,36,'Pulgar izq.','Respuesta rápida al strafe.'],['wall','Pared',26,54,50,84,'Pulgar izq.','Pared inmediata tras ráfaga.'],['crouch','Agachar',86,19,48,82,'Índice der.','Agáchate mientras apuntas.'],['scope','Mira',74,20,46,80,'Índice der.','Zoom sin soltar pulgar.'],['jump','Saltar',92,54,46,78,'Pulgar der.','Salto táctico en rush.'],['fire','Disp. D',82,72,52,80,'Pulgar der.','Compacto para barrido limpio.',1],['wp','Armas',54,13,46,80,'Índice der.','Libera las esquinas.']]}
+};
+const TR={
+  normal:[['n1','Calentamiento de arrastre',120,'20 tiros cortos con Desert Eagle del pecho hacia arriba.','Velocidad uniforme desde abajo del botón.'],['n2','Levantamiento en J',180,'Con MP40/M1887 arrastra suave hacia el lado del rival y arriba.','Suelta cada 4–5 balas para reiniciar dispersión.'],['n3','Control de retroceso AR',180,'Ráfagas de 6 balas con SCAR/AK desde cobertura.','Si pasa la cabeza baja Punto Rojo 6–10 puntos.'],['n4','Disparo + pared + giro',120,'1 tiro limpio, pared inmediata y paso lateral.','Fija memoria muscular en movimiento.']],
+  max:[['m1','Calentamiento de mira precisa',120,'M500 y Desert Eagle priorizando 1 tiro limpio.','En MAX acorta el arrastre un 10%.'],['m2','Levantamiento recto y diagonal',180,'Con M1887/UMP practica sobre objetivos en movimiento.','Botón algo menor evita frenarte en el borde.'],['m3','Ráfagas M1887 / MP40',180,'Series de 5 tiros pisando firme al disparar.','Si queda en pecho sube General +4 o DPI +20.'],['m4','Pico lateral + reseteo',120,'Asoma por la derecha, dispara corto y vuelve a cubrirte.','Constancia antes que fuerza brusca.']]
+};
+const TIPS=[
+  ['capa','Pegar capa','Coloca la mira antes de disparar','Deja la mira a la altura del pecho o cuello al correr.','Empieza justo bajo el pecho y sube recto.','Empieza apenas más cerca del cuello y acorta el arrastre.'],
+  ['capa','Pegar capa','Controla las ráfagas','Mantener presionado abre el retroceso. Corta cada 4–6 tiros.','Pausa breve entre ráfagas de MP40 y SCAR.','Guíate por el sonido del arma en MAX.'],
+  ['rush','Rush','No entres en línea recta','Avanza en ángulos cortos usando cobertura.','Usa cambios laterales rápidos al doblar.','Pisa firme antes de soltar escopeta.'],
+  ['rush','Rush','Presiona tras hacer daño','Si quitas más de la mitad, avanza para evitar cura.','Pared de flanco para forzar salida.','Lleva botiquín en esquina despejada.'],
+  ['pos','Posicionamiento','Ventaja del lado derecho','En 3.ª persona, asomar a la derecha expone menos cuerpo.','Úsalo en muros, casas y árboles.','Busca terreno alto en zonas abiertas.'],
+  ['pos','Posicionamiento','Rota temprano a zona','Guarda paredes para el cierre final en vez de gastarlas en tormenta.','Conserva al menos 2 paredes para rotar.','Mantén FPS estables bajando efectos si calienta.']
+];
+const rd=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))||f}catch{return f}};
+const S={m:localStorage.getItem('zx_m')==='max'?'max':'normal',cfg:{normal:{...DEF.normal,...rd('zx_n',{})},max:{...DEF.max,...rd('zx_x',{})}},ts:{normal:localStorage.getItem('zx_tn')||'',max:localStorage.getItem('zx_tx')||''},dev:localStorage.getItem('zx_d')||'sam-a54',dq:'',hud:localStorage.getItem('zx_h')||'2',hb:'fire',tf:'all',done:{normal:new Set(rd('zx_dn',[])),max:new Set(rd('zx_dx',[]))},tm:{run:0,iv:null,i:0,rem:120}};
+try{const u=new URLSearchParams(location.search),sm=u.get('mode'),ec=u.get('cfg');if((sm==='normal'||sm==='max')&&ec){S.m=sm;S.cfg[sm]={...DEF[sm],...JSON.parse(decodeURIComponent(atob(ec)))};history.replaceState({},'',location.pathname);}}catch{}
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let tt;const toast=x=>{const e=$('#toast');e.textContent=x;e.classList.add('open');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('open'),2400)};
+const fmt=s=>`${String(Math.floor(Math.max(0,s)/60)).padStart(2,'0')}:${String(Math.max(0,s)%60).padStart(2,'0')}`;
+const getD=()=>DPI.find(d=>d[0]===S.dev)||DPI[0];
+const copy=async(t,m)=>{try{await navigator.clipboard.writeText(t);toast(m)}catch{toast('Copia manual desde el cuadro')}};
+const shareTxt=()=>{const c=S.cfg[S.m],d=getD(),dp=S.m==='max'?d[5]:d[4];return `ZEUS XP · ${META[S.m].t}\nGeneral: ${c.general}\nPunto Rojo: ${c.redDot}\nMira x2: ${c.scope2x}\nMira x4: ${c.scope4x}\nFrancotirador: ${c.sniper}\nCámara Libre: ${c.freeLook}\nBotón disparo: ${c.fireButton}% (${c.pos})\n${d[8]?'Vel. cursor':'DPI'}: ${dp} (${d[1]} ${d[2]})\nHUD: ${S.hud} dedos\nConfiguración legal · Zeus XP`;};
+const shareUrl=()=>`${location.origin}${location.pathname}?mode=${S.m}&cfg=${btoa(encodeURIComponent(JSON.stringify(S.cfg[S.m])))}`;
+const stopT=()=>{S.tm.run=0;clearInterval(S.tm.iv);S.tm.iv=null};
+const saveMode=m=>{const now=new Date().toLocaleString('es-ES',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});localStorage.setItem(m==='max'?'zx_x':'zx_n',JSON.stringify(S.cfg[m]));localStorage.setItem(m==='max'?'zx_tx':'zx_tn',now);S.ts[m]=now;renderSum();renderTop();toast(`Guardado: ${META[m].t}`)};
+function renderTop(){
+  const M=META[S.m];document.body.dataset.mode=S.m;
+  $('#heroMode').textContent=M.t;$('#modeLbl').textContent=M.t;$('#heroSub').textContent=M.d;
+  $('#sensH').textContent=`Sensibilidad · ${M.t}`;$('#sensNote').textContent=M.e;$('#trTitle').textContent=`Rutina de 10 minutos · ${M.s}`;
+  $('#btnSave').textContent=`Guardar mi configuración de ${M.s}`;
+  $('#mStat').innerHTML=`<span>Normal: ${S.ts.normal||'Base'}</span><span>MAX: ${S.ts.max||'Base'}</span>`;
+  $$('.mbtn').forEach(b=>b.classList.toggle('on',b.dataset.m===S.m));
+}
+function renderSens(){
+  const c=S.cfg[S.m];
+  $('#presets').innerHTML=Object.entries(PRES[S.m]).map(([k,[l]])=>`<button class="sbtn ${c.p===k?'on':''}" data-p="${k}">${l}</button>`).join('');
+  $$('[data-p]').forEach(b=>b.onclick=()=>{S.cfg[S.m]={...PRES[S.m][b.dataset.p][1],p:b.dataset.p};renderSens();renderSum();renderHud();});
+  $('#sliders').innerHTML=FIELDS.map(([k,l,mn,mx,sx])=>{const v=c[k],pct=(v-mn)/(mx-mn)*100;return `<div class="sl"><div class="sltop"><b>${l}</b><span class="slval tab" id="v-${k}">${v}${sx}</span></div><div class="slctl"><button class="step" data-st="-2" data-k="${k}">−</button><input type="range" min="${mn}" max="${mx}" value="${v}" style="--p:${pct}%" data-rg="${k}"><button class="step" data-st="2" data-k="${k}">+</button></div>${k==='fireButton'?`<div class="posg">${['Baja','Media','Alta'].map(p=>`<button class="pbtn ${c.pos===p?'on':''}" data-pos="${p}">${p}</button>`).join('')}</div>`:''}</div>`}).join('');
+  $$('[data-rg]').forEach(r=>r.oninput=()=>{const k=r.dataset.rg,f=FIELDS.find(x=>x[0]===k),v=+r.value;c[k]=v;c.p='';r.style.setProperty('--p',`${(v-f[2])/(f[3]-f[2])*100}%`);$(`#v-${k}`).textContent=v+f[4];renderSum();if(k==='fireButton')renderHud()});
+  $$('[data-st]').forEach(b=>b.onclick=()=>{const k=b.dataset.k,f=FIELDS.find(x=>x[0]===k);c[k]=Math.max(f[2],Math.min(f[3],c[k]+ +b.dataset.st));c.p='';renderSens();renderSum();if(k==='fireButton')renderHud()});
+  $$('[data-pos]').forEach(b=>b.onclick=()=>{c.pos=b.dataset.pos;renderSens();renderSum()});
+}
+function renderSum(){
+  const c=S.cfg[S.m],d=getD();
+  $('#sumKv').innerHTML=FIELDS.map(([k,l,,,sx])=>`<div class="kv"><span>${l}</span><strong class="tab">${c[k]}${sx}${k==='fireButton'?' · '+c.pos:''}</strong></div>`).join('')+`<div class="kv"><span>${d[8]?'Vel. cursor':'DPI'}</span><strong class="tab">${S.m==='max'?d[5]:d[4]}</strong></div>`;
+  $('#savedInfo').innerHTML=`Normal: <b>${S.ts.normal||'Sin guardar'}</b><br>MAX: <b>${S.ts.max||'Sin guardar'}</b>`;
+}
+function renderDpi(){
+  const q=S.dq.toLowerCase(),list=DPI.filter(d=>`${d[1]} ${d[2]} ${d[3]}`.toLowerCase().includes(q));
+  $('#dList').innerHTML=list.map(d=>`<button class="ditem ${d[0]===S.dev?'on':''}" data-d="${d[0]}"><div>${d[1]} · ${d[2]}<small>${d[3]}</small></div><strong class="tab">${S.m==='max'?d[5]:d[4]}${d[8]?' vel.':' DPI'}</strong></button>`).join('');
+  $$('[data-d]').forEach(b=>b.onclick=()=>{S.dev=b.dataset.d;localStorage.setItem('zx_d',S.dev);renderDpi();renderSum()});
+  const d=getD();$('#dTitle').textContent=`${d[1]} ${d[2]}`;$('#dMeta').textContent=d[8]?'Ajuste legal desde Accesibilidad iOS':`Gama ${d[3]} · Tope seguro ${d[6]} DPI`;
+  $('#dCmp').innerHTML=`<div class="dbox ${S.m==='normal'?'on':''}"><small>Free Fire Normal</small><b class="tab">${d[4]}</b></div><div class="dbox ${S.m==='max'?'on':''}"><small>Free Fire MAX</small><b class="tab">${d[5]}</b></div>`;
+  $('#dNotes').innerHTML=`<li><b>Consejo:</b> ${d[7]}</li><li><b>Diferencia:</b> ${d[8]?'Usa misma velocidad refinada y ajusta sensibilidad dentro del juego.':`En MAX sugerimos +${d[5]-d[4]} DPI sobre Normal.`}</li>`;
+}
+function renderHud(){
+  const L=HUD[S.hud];$$('[data-hud]').forEach(b=>b.classList.toggle('on',b.dataset.hud===S.hud));
+  $('#hTitle').textContent=L.t;$('#hDesc').textContent=L.d;
+  if(!L.b.some(x=>x[0]===S.hb))S.hb='fire';
+  const fsz=S.cfg[S.m].fireButton;
+  $('#hCanvas').innerHTML=`<div class="ret"></div>`+L.b.map(([id,lb,x,y,sz,op,,f])=>{const w=Math.max(32,Math.min(70,Math.round((id==='fire'?fsz:sz)*.9)));return `<button class="hb ${f?'fire':''} ${id===S.hb?'sel':''}" data-hb="${id}" style="left:${x}%;top:${y}%;width:${w}px;height:${w}px;opacity:${Math.max(.6,op/100)}">${lb}</button>`}).join('');
+  $$('[data-hb]').forEach(b=>b.onclick=()=>{S.hb=b.dataset.hb;renderHud()});
+  const sel=L.b.find(x=>x[0]===S.hb)||L.b[0];
+  $('#hDetail').innerHTML=`<div class="kick">${META[S.m].t} · ${S.hud} dedos</div><h3 style="font-family:var(--fd);font-size:1.65rem">${sel[1]}</h3><div class="kv"><span>Dedo</span><b>${sel[6]}</b></div><div class="kv"><span>Tamaño</span><b class="tab">${sel[0]==='fire'?fsz:sel[4]}%</b></div><div class="kv"><span>Opacidad</span><b class="tab">${sel[5]}%</b></div><p style="margin-top:10px;font-size:.86rem;color:var(--in2)">${sel[7]}</p>`;
+}
+function updT(){const cur=TR[S.m][S.tm.i],rat=(cur[2]-S.tm.rem)/cur[2];$('#tDig').textContent=fmt(S.tm.rem);$('#rp').style.strokeDashoffset=String(578.05*(1-rat))}
+function renderTr(){
+  const R=TR[S.m],dn=S.done[S.m];$('#tPh').textContent=R[S.tm.i][1];$('#tGo').textContent=S.tm.run?'Pausar rutina':'Iniciar ejercicio';
+  $('#trDone').textContent=`${dn.size}/${R.length} completados`;updT();
+  $('#drills').innerHTML=R.map(([id,t,sec,d,c],i)=>`<div class="dr ${i===S.tm.i?'cur':''}"><button class="dck ${dn.has(id)?'done':''}" data-ck="${id}">${dn.has(id)?'✓':i+1}</button><div><button class="dt" data-sel="${i}">${t}</button><p>${d}</p><small>${c}</small></div><span class="tab">${sec/60}:00</span></div>`).join('');
+  $$('[data-ck]').forEach(b=>b.onclick=()=>{const id=b.dataset.ck;dn.has(id)?dn.delete(id):dn.add(id);localStorage.setItem(S.m==='max'?'zx_dx':'zx_dn',JSON.stringify([...dn]));renderTr()});
+  $$('[data-sel]').forEach(b=>b.onclick=()=>{stopT();S.tm.i=+b.dataset.sel;S.tm.rem=R[S.tm.i][2];renderTr()});
+}
+function renderTips(){
+  $$('[data-tf]').forEach(b=>b.classList.toggle('on',b.dataset.tf===S.tf));
+  $('#tips').innerHTML=TIPS.filter(t=>S.tf==='all'||t[0]===S.tf).map(t=>`<div class="tcard2"><div class="kick">${t[1]} · ${META[S.m].s}</div><h3>${t[2]}</h3><p>${t[3]}</p><div class="tm"><b>En ${META[S.m].t}:</b> ${S.m==='max'?t[5]:t[4]}</div></div>`).join('');
+}
+function renderAll(){renderTop();renderSens();renderSum();renderDpi();renderHud();renderTr();renderTips()}
+$$('.mbtn').forEach(b=>b.onclick=()=>{if(b.dataset.m===S.m)return;stopT();S.m=b.dataset.m;localStorage.setItem('zx_m',S.m);S.tm.i=0;S.tm.rem=TR[S.m][0][2];renderAll();toast(`Modo ${META[S.m].t}`)});
+$('#btnSave').onclick=()=>saveMode(S.m);
+$('#btnSaveOther').onclick=()=>saveMode(S.m==='normal'?'max':'normal');
+$('#btnReset').onclick=()=>{S.cfg[S.m]={...DEF[S.m]};renderSens();renderSum();renderHud();toast('Valores base restaurados')};
+$('#dSearch').oninput=e=>{S.dq=e.target.value;renderDpi()};
+$$('[data-hud]').forEach(b=>b.onclick=()=>{S.hud=b.dataset.hud;localStorage.setItem('zx_h',S.hud);renderHud()});
+$('#btnCopyHud').onclick=()=>copy(`HUD ${S.hud} dedos (${META[S.m].t})\n`+HUD[S.hud].b.map(x=>`- ${x[1]}: ${x[0]==='fire'?S.cfg[S.m].fireButton:x[4]}% (${x[6]})`).join('\n'),'HUD copiado');
+$('#tGo').onclick=()=>{if(S.tm.run){stopT();renderTr();return}if(S.tm.rem<=0){S.tm.i=0;S.tm.rem=TR[S.m][0][2]}S.tm.run=1;S.tm.iv=setInterval(()=>{S.tm.rem--;if(S.tm.rem<=0){const R=TR[S.m];S.done[S.m].add(R[S.tm.i][0]);localStorage.setItem(S.m==='max'?'zx_dx':'zx_dn',JSON.stringify([...S.done[S.m]]));if(S.tm.i<R.length-1){S.tm.i++;S.tm.rem=R[S.tm.i][2];toast('Siguiente: '+R[S.tm.i][1])}else{stopT();S.tm.rem=0;toast('¡Rutina de 10 minutos completada!')}renderTr()}else updT()},1000);renderTr()};
+$('#tNext').onclick=()=>{stopT();const R=TR[S.m];S.tm.i=(S.tm.i+1)%R.length;S.tm.rem=R[S.tm.i][2];renderTr()};
+$('#tRst').onclick=()=>{stopT();S.tm.i=0;S.tm.rem=TR[S.m][0][2];S.done[S.m].clear();localStorage.setItem(S.m==='max'?'zx_dx':'zx_dn','[]');renderTr()};
+$$('[data-tf]').forEach(b=>b.onclick=()=>{S.tf=b.dataset.tf;renderTips()});
+const openS=()=>{$('#mTxt').value=shareTxt();$('#modal').classList.add('open')};
+$('#btnShare').onclick=openS;$('#btnShareTop').onclick=openS;
+$('#mClose').onclick=()=>$('#modal').classList.remove('open');
+$('#modal').onclick=e=>{if(e.target.id==='modal')$('#modal').classList.remove('open')};
+$('#mCopy').onclick=()=>copy(shareTxt(),'Sensibilidad copiada');
+$('#mLink').onclick=()=>copy(shareUrl(),'Enlace copiado');
+$('#mNat').onclick=async()=>{if(navigator.share){try{await navigator.share({title:'Zeus XP',text:shareTxt(),url:shareUrl()});return}catch{}}copy(shareTxt()+'\n\n'+shareUrl(),'Copiado para compartir')};
+S.tm.rem=TR[S.m][0][2];renderAll();
+</script>
+</body>
+</html>
