@@ -1,400 +1,469 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<title>Zeus XP — Free Fire Normal y MAX</title>
-<meta name="description" content="Panel legal de entrenamiento, sensibilidad, DPI, HUD y consejos para Free Fire Normal y Free Fire MAX." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Zeus XP — Entrenamiento y configuración legal para Free Fire</title>
+<meta name="description" content="Panel legal de entrenamiento, sensibilidad, DPI, HUD y consejos para Free Fire Normal y Free Fire MAX. Sin hacks ni modificaciones del juego."/>
+<meta property="og:title" content="Zeus XP — Free Fire Normal y MAX"/>
+<meta property="og:description" content="Configura tu sensibilidad, DPI por modelo, HUD de 2/3/4 dedos y rutina de 10 minutos para mejorar tu precisión legalmente."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
-:root{
-  --fd:'Barlow Condensed',system-ui,sans-serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,monospace;
-  --bg:#060b14;--el:#0c1424;--sf:#0f192d;--sfh:#15233d;--soft:rgba(59,130,246,.1);
-  --bd:rgba(148,163,184,.16);--bds:rgba(59,130,246,.45);
-  --ink:#f1f5f9;--in2:#cbd5e1;--mut:#94a3b8;
-  --ac:#3b82f6;--acs:#60a5fa;--act:#fff;--glow:rgba(59,130,246,.28);--rgb:59,130,246;
-}
-body[data-mode="max"]{
-  --bg:#0b0905;--el:#141009;--sf:#1a150b;--sfh:#241d10;--soft:rgba(234,179,8,.1);
-  --bd:rgba(214,194,140,.18);--bds:rgba(234,179,8,.48);
-  --ink:#faf6eb;--in2:#e2d8bd;--mut:#b0a282;
-  --ac:#eab308;--acs:#facc15;--act:#0f0b04;--glow:rgba(234,179,8,.28);--rgb:234,179,8;
-}
-*{box-sizing:border-box;margin:0;padding:0}
+:root{--fd:'Barlow Condensed',system-ui,sans-serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,monospace;--bg:#060b14;--be:#0c1424;--sf:#0f192d;--sh:#15233d;--ss:rgba(59,130,246,.09);--bd:rgba(148,163,184,.14);--bs:rgba(59,130,246,.42);--ik:#f1f5f9;--is:#cbd5e1;--im:#94a3b8;--ac:#3b82f6;--as:#60a5fa;--ao:#fff;--ag:rgba(59,130,246,.24);--ar:59,130,246;--dg:#ef4444;--r:16px;--rl:22px;--ez:cubic-bezier(.16,1,.3,1);--th:54px;--bh:58px}
+body[data-mode="max"]{--bg:#0b0905;--be:#141009;--sf:#1a150b;--sh:#241d10;--ss:rgba(234,179,8,.1);--bd:rgba(214,194,140,.16);--bs:rgba(234,179,8,.46);--ik:#faf6eb;--is:#e2d8bd;--im:#b0a282;--ac:#eab308;--as:#facc15;--ao:#0f0b04;--ag:rgba(234,179,8,.26);--ar:234,179,8}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;background:var(--bg)}
-body{font-family:var(--fb);background:var(--bg);color:var(--ink);line-height:1.5;min-height:100vh;padding-bottom:74px;transition:background .22s,color .22s}
+body{font-family:var(--fb);background:var(--bg);color:var(--ik);line-height:1.55;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased;padding-bottom:calc(var(--bh) + env(safe-area-inset-bottom,0px) + 16px);transition:background-color .22s var(--ez),color .22s var(--ez)}
 @media(min-width:768px){body{padding-bottom:0}}
-button,input,textarea{font-family:inherit;color:inherit}
-button{cursor:pointer;background:none;border:none;touch-action:manipulation}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;touch-action:manipulation}
 a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--as);outline-offset:2px}
 .tab{font-family:var(--fm);font-variant-numeric:tabular-nums}
-.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
-@media(min-width:768px){.wrap{padding:0 28px}}
-.top{position:sticky;top:0;z-index:40;height:54px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
-.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-family:var(--fd);font-size:1.7rem;font-weight:800;letter-spacing:.06em;white-space:nowrap}
-.brand span{color:var(--acs)}
-.nav{display:none;gap:24px;font-size:.9rem;font-weight:600;color:var(--mut)}
+.cx{width:100%;max-width:1180px;margin:0 auto;padding:0 16px}
+@media(min-width:768px){.cx{padding:0 28px}}
+.top{position:sticky;top:0;z-index:40;height:var(--th);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+.topi{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.bm{font-family:var(--fd);font-size:1.7rem;font-weight:800;letter-spacing:.06em;white-space:nowrap}
+.bm span{color:var(--as)}
+.nav{display:none;align-items:center;gap:26px}
 @media(min-width:768px){.nav{display:flex}}
-.nav a:hover{color:var(--ink)}
-.cta-sm{height:38px;padding:0 15px;border-radius:10px;background:var(--ac);color:var(--act);font-size:.84rem;font-weight:700;white-space:nowrap}
-.hero{padding:26px 0 32px;border-bottom:1px solid var(--bd);background:radial-gradient(circle at 82% 18%,rgba(var(--rgb),.22),transparent 46%),radial-gradient(circle at 12% 80%,rgba(var(--rgb),.08),transparent 40%),var(--bg)}
-.hgrid{display:grid;gap:22px}
-@media(min-width:920px){.hgrid{grid-template-columns:1.15fr .85fr;align-items:center;gap:36px}}
-.hbrand{display:flex;align-items:center;gap:16px}
-.logo{width:76px;height:76px;border-radius:18px;border:1px solid var(--bds);background:#070b14;display:grid;place-items:center;flex-shrink:0;box-shadow:0 10px 28px rgba(0,0,0,.45)}
-.kick{font-size:.8rem;font-weight:700;color:var(--acs);margin-bottom:4px}
-h1{font-family:var(--fd);font-size:clamp(2.3rem,6vw,3.9rem);font-weight:800;line-height:.96}
-h1 span{color:var(--acs)}
-.sub{margin-top:10px;color:var(--in2);font-size:.95rem;max-width:56ch}
-.meta{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;color:var(--mut)}
-.mpanel,.card{background:var(--el);border:1px solid var(--bd);border-radius:18px;padding:18px}
-@media(min-width:768px){.card{padding:22px}}
-.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
-.mbtn{min-height:74px;border-radius:14px;border:1px solid var(--bd);background:var(--sf);padding:12px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;transition:transform .15s,box-shadow .2s,background .2s}
-.mbtn:active{transform:scale(.97)}
-.mbtn b{font-family:var(--fd);font-size:1.4rem;letter-spacing:.04em;line-height:1}
-.mbtn small{font-size:.76rem;color:var(--mut)}
-.mbtn[data-m="normal"].on{background:linear-gradient(145deg,#1d4ed8,#2563eb);border-color:#60a5fa;color:#fff;box-shadow:0 10px 24px rgba(37,99,235,.35)}
-.mbtn[data-m="normal"].on small{color:#dbeafe}
-.mbtn[data-m="max"].on{background:linear-gradient(145deg,#ca8a04,#eab308);border-color:#fde047;color:#0f0b04;box-shadow:0 10px 24px rgba(234,179,8,.32)}
-.mbtn[data-m="max"].on small{color:#2c2105}
-.mstat{display:flex;justify-content:space-between;gap:8px;font-size:.76rem;color:var(--mut);margin-top:10px}
-section.sec{padding:36px 0;border-bottom:1px solid var(--bd);scroll-margin-top:60px}
-.sh{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
-@media(min-width:768px){.sh.row{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:20px}}
-h2{font-family:var(--fd);font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;line-height:1.05}
-.sd{font-size:.92rem;color:var(--mut);max-width:60ch}
-.g2{display:grid;gap:16px}
-@media(min-width:900px){.g2.sens{grid-template-columns:1.35fr .65fr}.g2.dpi{grid-template-columns:.95fr 1.05fr}.g2.hud{grid-template-columns:1.4fr .6fr}.g2.tr{grid-template-columns:.82fr 1.18fr}}
-.seg{display:flex;flex-wrap:wrap;gap:8px}
-.sbtn{min-height:42px;padding:0 15px;border-radius:11px;border:1px solid var(--bd);background:var(--sf);color:var(--in2);font-size:.84rem;font-weight:600;white-space:nowrap}
-.sbtn.on{background:var(--ac);border-color:var(--acs);color:var(--act)}
-.sl{padding:14px 0;border-bottom:1px solid var(--bd)}
-.sl:last-child{border-bottom:none;padding-bottom:0}
-.sltop{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
-.sltop b{font-size:.95rem}.sltop small{color:var(--mut);margin-left:6px;font-size:.78rem}
-.slval{font-size:1.4rem;font-weight:700;color:var(--acs)}
-.slctl{display:grid;grid-template-columns:44px 1fr 44px;gap:10px;align-items:center}
-.step{width:44px;height:44px;border-radius:11px;background:var(--sf);border:1px solid var(--bd);font-size:1.25rem;font-weight:700}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:99px;background:linear-gradient(to right,var(--ac) var(--p,50%),rgba(148,163,184,.22) var(--p,50%))}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--acs);border:3px solid var(--el);box-shadow:0 2px 8px rgba(0,0,0,.5)}
-.posg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
-.pbtn{min-height:42px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);font-size:.82rem;font-weight:600;color:var(--in2)}
-.pbtn.on{background:var(--soft);border-color:var(--acs);color:var(--acs)}
-.kv{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--bd);font-size:.9rem}
-.kv:last-child{border-bottom:none}.kv span{color:var(--mut)}
-.btns{display:flex;flex-direction:column;gap:10px;margin-top:14px}
-.bp,.bs,.bg{width:100%;min-height:48px;padding:0 16px;border-radius:13px;font-size:.92rem;font-weight:700;display:flex;align-items:center;justify-content:center}
-.bp{background:var(--ac);color:var(--act);box-shadow:0 8px 20px var(--glow)}
-.bs{background:var(--sf);color:var(--ink);border:1px solid var(--bds)}
-.bg{min-height:42px;color:var(--mut);border:1px solid var(--bd);font-size:.84rem}
-.inp{width:100%;min-height:46px;padding:0 14px;border-radius:11px;border:1px solid var(--bd);background:var(--sf);font-size:.94rem}
-.dlist{max-height:270px;overflow-y:auto;margin-top:10px;border-top:1px solid var(--bd)}
-.ditem{width:100%;min-height:52px;padding:8px 6px;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;border-bottom:1px solid var(--bd)}
-.ditem.on{background:var(--soft)}
-.ditem small{display:block;color:var(--mut);font-size:.76rem}
-.ditem strong{color:var(--acs);font-size:.88rem;white-space:nowrap}
-.dcmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
-.dbox{padding:16px;border-radius:14px;border:1px solid var(--bd);background:var(--sf)}
-.dbox.on{border-color:var(--acs);background:var(--soft)}
-.dbox small{display:block;color:var(--mut);font-size:.78rem;margin-bottom:4px}
-.dbox b{font-size:2.3rem;line-height:1}
-.dbox.on b{color:var(--acs)}
-.notes{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:.88rem;color:var(--in2)}
-.notes li{padding-top:8px;border-top:1px solid var(--bd)}
-.hscr{width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--bds);background:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px) 0 0/12.5% 25%,linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px) 0 0/12.5% 25%,radial-gradient(circle,rgba(var(--rgb),.16),rgba(0,0,0,.7) 75%);position:relative;overflow:hidden}
-.ret{position:absolute;left:50%;top:48%;width:22px;height:22px;transform:translate(-50%,-50%);border:1.5px solid rgba(255,255,255,.35);border-radius:50%;pointer-events:none}
-.hb{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:1.5px solid rgba(255,255,255,.55);background:rgba(15,23,42,.78);color:#fff;font-size:clamp(.58rem,1.4vw,.76rem);font-weight:700;line-height:1.05;padding:2px}
-.hb.fire{border-color:var(--acs);background:rgba(var(--rgb),.32)}
-.hb.sel{transform:translate(-50%,-50%) scale(1.12);background:var(--ac);color:var(--act);border-color:var(--acs);box-shadow:0 0 0 5px var(--glow);z-index:2}
-.tcard{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
-.ring{position:relative;width:196px;height:196px}
-.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
-.rt{fill:none;stroke:rgba(148,163,184,.18);stroke-width:10}
-.rp{fill:none;stroke:var(--acs);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .25s linear}
+.nav a{font-size:.9rem;font-weight:600;color:var(--im);padding:6px 0;position:relative;white-space:nowrap}
+.nav a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ac);transform:scaleX(0);transition:transform .18s var(--ez)}
+.nav a:hover,.nav a.on{color:var(--ik)}.nav a.on::after,.nav a:hover::after{transform:scaleX(1)}
+.tcta{height:38px;padding:0 15px;border-radius:10px;background:var(--ac);color:var(--ao);font-size:.85rem;font-weight:700;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.tcta:hover{background:var(--as)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--bd);padding:28px 0 32px}
+@media(min-width:768px){.hero{padding:44px 0 48px}}
+.hbg{position:absolute;inset:0;pointer-events:none}
+.hbgl{position:absolute;inset:0;opacity:0;transition:opacity .32s var(--ez)}
+body[data-mode="normal"] .hbgl.bn,body[data-mode="max"] .hbgl.bm2{opacity:1}
+.hbgl.bn{background:radial-gradient(ellipse 75% 80% at 18% 25%,rgba(37,99,235,.42),transparent 65%),radial-gradient(ellipse 55% 65% at 88% 75%,rgba(234,179,8,.12),transparent 60%),linear-gradient(135deg,#071329,#060b14 60%,#0a1935)}
+.hbgl.bm2{background:radial-gradient(ellipse 75% 80% at 18% 25%,rgba(234,179,8,.38),transparent 65%),radial-gradient(ellipse 55% 65% at 88% 75%,rgba(59,130,246,.12),transparent 60%),linear-gradient(135deg,#1d1404,#0b0905 60%,#231807)}
+.hi{position:relative;z-index:1;display:grid;gap:24px}
+@media(min-width:960px){.hi{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}}
+.hb{display:flex;align-items:center;gap:16px}
+.lf{width:76px;height:76px;border-radius:18px;overflow:hidden;border:1px solid var(--bs);flex-shrink:0;box-shadow:0 12px 32px rgba(0,0,0,.45)}
+@media(min-width:768px){.lf{width:90px;height:90px;border-radius:22px}}
+.kk{font-size:.8rem;font-weight:700;color:var(--as);letter-spacing:.03em}
+.ht{font-family:var(--fd);font-size:clamp(2.4rem,6vw,4rem);font-weight:800;line-height:.96;letter-spacing:.02em}
+.ht .ac{color:var(--as)}
+.hs{margin-top:10px;font-size:.96rem;color:var(--is);max-width:56ch}
+.hm{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 10px;font-size:.8rem;color:var(--im)}
+.mp{background:color-mix(in srgb,var(--be) 90%,transparent);backdrop-filter:blur(12px);border:1px solid var(--bd);border-radius:var(--rl);padding:18px;display:flex;flex-direction:column;gap:12px}
+.mpl{font-size:.84rem;font-weight:600;color:var(--im);display:flex;justify-content:space-between;gap:8px}
+.mpl strong{color:var(--as)}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mb{min-height:74px;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf);padding:12px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;transition:all .18s var(--ez)}
+.mbt{font-family:var(--fd);font-size:1.4rem;font-weight:800;letter-spacing:.04em;line-height:1.05}
+.mbs{font-size:.75rem;color:var(--im)}
+.mb[data-t="normal"].on{background:linear-gradient(145deg,#1d4ed8,#2563eb);border-color:#60a5fa;color:#fff;box-shadow:0 10px 26px rgba(37,99,235,.35)}
+.mb[data-t="normal"].on .mbs{color:#dbeafe}
+.mb[data-t="max"].on{background:linear-gradient(145deg,#ca8a04,#eab308);border-color:#fde047;color:#0f0b04;box-shadow:0 10px 26px rgba(234,179,8,.32)}
+.mb[data-t="max"].on .mbs{color:#2c2105}
+.ms{display:flex;justify-content:space-between;gap:8px;font-size:.78rem;color:var(--im)}
+.sec{padding:38px 0;border-bottom:1px solid var(--bd);scroll-margin-top:calc(var(--th) + 10px)}
+@media(min-width:768px){.sec{padding:52px 0}}
+.shd{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+@media(min-width:768px){.shd.sp{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:24px}}
+.st{font-family:var(--fd);font-size:clamp(1.85rem,4vw,2.55rem);font-weight:800;line-height:1.04}
+.sd{font-size:.93rem;color:var(--im);max-width:62ch}
+.pn{background:var(--be);border:1px solid var(--bd);border-radius:var(--rl);padding:20px}
+@media(min-width:768px){.pn{padding:24px}}
+.gs{display:grid;gap:16px}
+@media(min-width:900px){.gs{grid-template-columns:1.35fr .65fr;align-items:start;gap:22px}}
+.sg{display:flex;flex-wrap:wrap;gap:8px}
+.sb{min-height:42px;padding:0 15px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);color:var(--is);font-size:.85rem;font-weight:600;white-space:nowrap}
+.sb:hover{background:var(--sh);color:var(--ik)}
+.sb.on{background:var(--ac);border-color:var(--as);color:var(--ao)}
+.sl{display:flex;flex-direction:column;gap:15px}
+.sr{padding-bottom:15px;border-bottom:1px solid var(--bd)}.sr:last-child{padding-bottom:0;border-bottom:0}
+.st2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px}
+.sn{font-size:.97rem;font-weight:700}.sh2{font-size:.79rem;color:var(--im);margin-left:6px}
+.sv{font-size:1.4rem;font-weight:700;color:var(--as)}
+.sc{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:10px}
+.stbtn{width:44px;height:44px;border-radius:12px;background:var(--sf);border:1px solid var(--bd);font-size:1.25rem;font-weight:700}
+.stbtn:hover{background:var(--sh);border-color:var(--bs)}
+input[type=range].rg{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:999px;background:linear-gradient(to right,var(--ac) 0%,var(--ac) var(--p,50%),rgba(148,163,184,.22) var(--p,50%),rgba(148,163,184,.22) 100%);outline:0;cursor:pointer}
+input[type=range].rg::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--as);border:3px solid var(--be);box-shadow:0 2px 8px rgba(0,0,0,.5)}
+input[type=range].rg::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--as);border:3px solid var(--be)}
+.fpg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.fpb{min-height:42px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);font-size:.82rem;font-weight:600;color:var(--is)}
+.fpb.on{background:var(--ss);border-color:var(--as);color:var(--as)}
+.kv{display:flex;flex-direction:column;margin-top:10px}
+.kvr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--bd);font-size:.9rem}
+.kvr:last-child{border-bottom:0}.kvr span{color:var(--im)}
+.bsk{display:flex;flex-direction:column;gap:9px;margin-top:14px}
+.bp,.bsec,.bg{width:100%;min-height:48px;padding:0 18px;border-radius:13px;font-size:.92rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.bp{background:var(--ac);color:var(--ao);box-shadow:0 8px 20px var(--ag)}.bp:hover{background:var(--as)}
+.bsec{background:var(--sf);color:var(--ik);border:1px solid var(--bs)}.bsec:hover{background:var(--sh)}
+.bg{min-height:42px;color:var(--im);border:1px solid var(--bd);font-size:.85rem}.bg:hover{color:var(--ik);border-color:var(--bs)}
+.snote{margin-top:10px;font-size:.8rem;color:var(--im);display:flex;flex-direction:column;gap:3px}
+.dg2{display:grid;gap:18px}
+@media(min-width:860px){.dg2{grid-template-columns:.95fr 1.05fr;gap:22px}}
+.lbl{display:block;font-size:.85rem;font-weight:600;color:var(--is);margin-bottom:7px}
+.inp,.sel{width:100%;min-height:46px;padding:0 13px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);font-size:.93rem}
+.dlist{display:flex;flex-direction:column;max-height:285px;overflow-y:auto;margin-top:12px;border-top:1px solid var(--bd)}
+.di{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 8px;border-bottom:1px solid var(--bd)}
+.di:hover{background:var(--sf)}.di.on{background:var(--ss)}
+.din{font-size:.92rem;font-weight:600}.dim{font-size:.76rem;color:var(--im)}.did{font-size:.88rem;font-weight:700;color:var(--as);white-space:nowrap}
+.dx{min-width:32px;min-height:32px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--im);font-weight:700}
+.dx:hover{border-color:var(--dg);color:var(--dg)}
+.addd{margin-top:14px;border-top:1px solid var(--bd);padding-top:10px}
+.addd summary{cursor:pointer;font-size:.89rem;font-weight:700;color:var(--as);list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:42px}
+.addf{display:flex;flex-direction:column;gap:9px;margin-top:8px}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.dcmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.dbox{padding:16px;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf)}
+.dbox.on{border-color:var(--as);background:var(--ss)}
+.dbl{font-size:.78rem;font-weight:600;color:var(--im);margin-bottom:5px}
+.dbn{font-size:clamp(1.9rem,5vw,2.6rem);font-weight:800;line-height:1}
+.dbox.on .dbn{color:var(--as)}.dbs{margin-top:5px;font-size:.78rem;color:var(--im)}
+.nl{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:.89rem;color:var(--is)}
+.nl li{padding-top:9px;border-top:1px solid var(--bd)}
+.hl{display:grid;gap:18px}
+@media(min-width:960px){.hl{grid-template-columns:1.4fr .6fr;align-items:start}}
+.hc{width:100%;aspect-ratio:16/9;border-radius:var(--r);border:1px solid var(--bs);background:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px) 0 0/12.5% 25%,linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px) 0 0/12.5% 25%,radial-gradient(circle at 50% 45%,rgba(var(--ar),.14),rgba(0,0,0,.65) 75%);position:relative;overflow:hidden;user-select:none}
+.hret{position:absolute;left:50%;top:48%;width:24px;height:24px;transform:translate(-50%,-50%);border:1.5px solid rgba(255,255,255,.35);border-radius:50%;pointer-events:none}
+.hret::after{content:'';position:absolute;left:50%;top:50%;width:4px;height:4px;border-radius:50%;background:var(--as);transform:translate(-50%,-50%)}
+.hbnode{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:1.5px solid rgba(255,255,255,.52);background:rgba(15,23,42,.75);color:#f8fafc;display:flex;align-items:center;justify-content:center;font-size:clamp(.58rem,1.4vw,.76rem);font-weight:700;text-align:center;line-height:1.05;cursor:grab;touch-action:none}
+.hbnode.fire{border-color:var(--as);background:rgba(var(--ar),.32)}
+.hbnode.on{transform:translate(-50%,-50%) scale(1.1);border-color:var(--as);background:var(--ac);color:var(--ao);box-shadow:0 0 0 6px var(--ag);z-index:3}
+.hbnode.dr{cursor:grabbing;z-index:6}
+.hms{display:flex;flex-direction:column;gap:11px;margin-top:14px;padding-top:12px;border-top:1px solid var(--bd)}
+.hmh{display:flex;justify-content:space-between;font-size:.82rem;color:var(--is);margin-bottom:5px}
+.tg{display:grid;gap:18px}
+@media(min-width:960px){.tg{grid-template-columns:.85fr 1.15fr;align-items:start}}
+.tc{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.rw{position:relative;width:206px;height:206px}
+.rs{width:100%;height:100%;transform:rotate(-90deg)}
+.rt{fill:none;stroke:rgba(148,163,184,.16);stroke-width:10}
+.rp{fill:none;stroke:var(--as);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .25s linear}
 .rc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
-.rc b{font-size:2.6rem;line-height:1}.rc span{font-size:.78rem;color:var(--mut);max-width:130px}
-.tctl{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
-.tctl .s2{grid-column:span 2}
-.dr{display:grid;grid-template-columns:42px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--bd);align-items:start}
-.dr:last-child{border-bottom:none}
-.dr.cur .dt{color:var(--acs)}
-.dck{width:42px;height:42px;border-radius:11px;border:1px solid var(--bd);background:var(--sf);font-weight:700}
-.dck.done{background:var(--ac);border-color:var(--acs);color:var(--act)}
-.dt{font-weight:700;font-size:.96rem;text-align:left}
-.dr p{font-size:.85rem;color:var(--in2);margin-top:3px}.dr small{display:block;font-size:.78rem;color:var(--mut);margin-top:4px}
-.tgrid{display:grid;gap:14px;margin-top:16px}
-@media(min-width:720px){.tgrid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1060px){.tgrid{grid-template-columns:repeat(3,1fr)}}
-.tcard2{background:var(--el);border:1px solid var(--bd);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
-.tcard2 h3{font-family:var(--fd);font-size:1.4rem;line-height:1.1}
-.tcard2 p{font-size:.88rem;color:var(--in2)}
-.tcard2 .tm{margin-top:auto;padding-top:10px;border-top:1px solid var(--bd);font-size:.82rem;color:var(--mut)}
-footer{padding:24px 0 32px;font-size:.82rem;color:var(--mut)}
-.bnav{position:fixed;left:0;right:0;bottom:0;z-index:40;height:58px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--bd);display:grid;grid-template-columns:repeat(5,1fr)}
-@media(min-width:768px){.bnav{display:none}}
-.bnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.68rem;font-weight:600;color:var(--mut)}
-.bnav a:hover{color:var(--acs)}
-.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:16px}
-.modal.open{display:flex}
-.msheet{width:100%;max-width:480px;background:var(--el);border:1px solid var(--bds);border-radius:20px;padding:20px}
-.msheet textarea{width:100%;min-height:190px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);padding:12px;font-family:var(--fm);font-size:.78rem;margin:12px 0}
-.toast{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:var(--ink);color:#090d16;padding:10px 16px;border-radius:11px;font-size:.85rem;font-weight:700;z-index:80;display:none}
-.toast.open{display:block}
+.tdig{font-size:2.7rem;font-weight:700;line-height:1}.tph{font-size:.8rem;color:var(--im);max-width:140px}
+.tctl{display:grid;grid-template-columns:1fr 1fr;gap:9px;width:100%}.tctl .s2{grid-column:span 2}
+.drrow{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--bd)}
+.drrow:last-child{border-bottom:0}.drrow.cur .drt{color:var(--as)}
+.drck{width:42px;height:42px;border-radius:11px;border:1px solid var(--bd);background:var(--sf);color:var(--im);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.drck.on{background:var(--ac);border-color:var(--as);color:var(--ao)}
+.drt{font-size:.98rem;font-weight:700;text-align:left}.drd{font-size:.86rem;color:var(--is);margin-top:3px}.drc{font-size:.8rem;color:var(--im);margin-top:4px}
+.trp{margin-top:20px}
+.trs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+@media(min-width:640px){.trs{grid-template-columns:repeat(4,1fr)}}
+.ts{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:11px 13px}
+.ts span{display:block;font-size:.75rem;color:var(--im)}.ts strong{font-size:1.45rem;color:var(--as);line-height:1.15}
+.tb{position:relative;width:100%;height:290px;border-radius:var(--r);border:1px solid var(--bs);background:linear-gradient(rgba(148,163,184,.05) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(148,163,184,.05) 1px,transparent 1px) 0 0/48px 48px,radial-gradient(circle at 50% 40%,rgba(var(--ar),.14),rgba(0,0,0,.72) 75%);overflow:hidden;user-select:none;touch-action:manipulation}
+.tt{position:absolute;width:56px;height:56px;border-radius:50%;transform:translate(-50%,-50%);border:2px solid var(--as);background:radial-gradient(circle,#ef4444 0%,#ef4444 26%,rgba(var(--ar),.85) 28%,rgba(var(--ar),.2) 70%);box-shadow:0 0 0 4px rgba(0,0,0,.45)}
+.tov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(6,11,20,.78);text-align:center;padding:18px}
+.tt[hidden],.tov[hidden]{display:none!important}
+.wg{display:grid;gap:14px;margin-top:18px}
+@media(min-width:680px){.wg{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1080px){.wg{grid-template-columns:repeat(4,1fr)}}
+.wc,.tipc{background:var(--be);border:1px solid var(--bd);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:9px}
+.rbox{height:88px;border-radius:11px;background:var(--sf);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center}
+.tpg{display:grid;gap:14px;margin-top:18px}
+@media(min-width:720px){.tpg{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1080px){.tpg{grid-template-columns:repeat(3,1fr)}}
+.ft{padding:26px 0 32px;font-size:.82rem;color:var(--im)}
+.fti{display:flex;flex-direction:column;gap:8px}
+@media(min-width:768px){.fti{flex-direction:row;justify-content:space-between}}
+.bb{position:fixed;left:0;right:0;bottom:0;z-index:40;height:calc(var(--bh) + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:color-mix(in srgb,var(--bg) 93%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--bd);display:grid;grid-template-columns:repeat(5,1fr)}
+@media(min-width:768px){.bb{display:none}}
+.tbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;color:var(--im);font-size:.67rem;font-weight:600}
+.tbtn svg{width:20px;height:20px}.tbtn.on{color:var(--as)}
+.mbk{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .18s var(--ez)}
+@media(min-width:640px){.mbk{align-items:center;padding:20px}}
+.mbk.on{opacity:1;pointer-events:auto}
+.msh{width:100%;max-width:500px;background:var(--be);border:1px solid var(--bs);border-radius:22px 22px 0 0;padding:20px 20px calc(22px + env(safe-area-inset-bottom,0px))}
+@media(min-width:640px){.msh{border-radius:20px;padding:22px}}
+.sprev{width:100%;min-height:200px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);padding:12px;font-family:var(--fm);font-size:.79rem;line-height:1.48;margin:12px 0}
+.tst{position:fixed;left:50%;bottom:calc(var(--bh) + 16px);transform:translate(-50%,14px);z-index:80;background:var(--ik);color:#090d16;padding:11px 16px;border-radius:11px;font-size:.86rem;font-weight:700;opacity:0;pointer-events:none;max-width:calc(100vw - 32px);text-align:center;transition:all .18s var(--ez)}
+@media(min-width:768px){.tst{bottom:24px}}
+.tst.on{opacity:1;transform:translate(-50%,0)}
 </style>
 </head>
 <body data-mode="normal">
-<header class="top"><div class="wrap">
-  <a href="#top" class="brand">ZEUS <span>XP</span></a>
-  <nav class="nav">
-    <a href="#sensi">Sensibilidad</a><a href="#dpi">DPI</a><a href="#hud">HUD</a><a href="#entrenar">Entrenamiento</a><a href="#consejos">Consejos</a>
-  </nav>
-  <button class="cta-sm" id="btnShareTop">Compartir</button>
+<header class="top"><div class="cx topi">
+<a href="#inicio" class="bm">ZEUS <span>XP</span></a>
+<nav class="nav"><a href="#sensibilidad" data-nav="sensibilidad" class="on">Sensibilidad</a><a href="#dpi" data-nav="dpi">DPI</a><a href="#hud" data-nav="hud">HUD</a><a href="#entrenamiento" data-nav="entrenamiento">Entrenamiento</a><a href="#consejos" data-nav="consejos">Consejos</a></nav>
+<button type="button" class="tcta" id="shBtn">Compartir</button>
 </div></header>
-
-<main id="top">
-<section class="hero"><div class="wrap hgrid">
-  <div>
-    <div class="hbrand">
-      <div class="logo">
-        <svg viewBox="0 0 64 64" width="56" height="56" aria-label="Zeus XP">
-          <path d="M32 4 56 17v30L32 60 8 47V17z" fill="#0d1320" stroke="#3b82f6" stroke-width="2.5"/>
-          <path d="M32 4 56 17v30L32 60" fill="none" stroke="#eab308" stroke-width="2.5"/>
-          <path d="M36 11 19 35h11l-3 18 18-24H34z" fill="url(#zx)"/>
-          <defs><linearGradient id="zx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset=".5" stop-color="#3b82f6"/><stop offset=".51" stop-color="#eab308"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
-        </svg>
-      </div>
-      <div>
-        <div class="kick">Panel legal de entrenamiento y configuración</div>
-        <h1>ZEUS <span>XP</span> · <span id="heroMode">Free Fire Normal</span></h1>
-      </div>
-    </div>
-    <p class="sub" id="heroSub">Respuesta ágil y control estable para levantar mira en equipos de gama baja, media y alta.</p>
-    <div class="meta"><span>Sin aimbot</span>·<span>Sin auto-headshot</span>·<span>No modifica el juego</span>·<span>Perfiles separados</span></div>
-  </div>
-  <div class="mpanel">
-    <div style="display:flex;justify-content:space-between;font-size:.82rem;color:var(--mut)"><span>Elige tu versión</span><strong id="modeLbl" style="color:var(--acs)">Free Fire Normal</strong></div>
-    <div class="mgrid">
-      <button class="mbtn on" data-m="normal"><b>FREE FIRE NORMAL</b><small>Azul · Perfil propio</small></button>
-      <button class="mbtn" data-m="max"><b>FREE FIRE MAX</b><small>Dorado · Perfil propio</small></button>
-    </div>
-    <div class="mstat" id="mStat"></div>
-  </div>
-</div></section>
-
-<section class="sec" id="sensi"><div class="wrap">
-  <div class="sh row"><div><div class="kick">Configuración independiente</div><h2 id="sensH">Sensibilidad · Free Fire Normal</h2><p class="sd" id="sensNote"></p></div><div class="seg" id="presets"></div></div>
-  <div class="g2 sens">
-    <div class="card" id="sliders"></div>
-    <div class="card">
-      <h3 style="font-family:var(--fd);font-size:1.5rem">Resumen activo</h3>
-      <div id="sumKv" style="margin-top:8px"></div>
-      <div class="btns">
-        <button class="bp" id="btnSave">Guardar mi configuración de Normal</button>
-        <button class="bs" id="btnShare">Compartir mi sensibilidad</button>
-        <button class="bg" id="btnSaveOther">Guardar también la otra versión</button>
-        <button class="bg" id="btnReset">Restablecer valores base</button>
-      </div>
-      <div id="savedInfo" style="margin-top:10px;font-size:.8rem;color:var(--mut)"></div>
-    </div>
-  </div>
-</div></section>
-
-<section class="sec" id="dpi"><div class="wrap">
-  <div class="sh"><div class="kick">Ajuste seguro por equipo</div><h2>DPI recomendado según tu celular</h2><p class="sd">Valores diferentes para Free Fire Normal y Free Fire MAX.</p></div>
-  <div class="g2 dpi">
-    <div class="card">
-      <label style="display:block;font-size:.84rem;font-weight:600;margin-bottom:6px">Busca tu marca o modelo</label>
-      <input type="search" id="dSearch" class="inp" placeholder="Samsung, Xiaomi, Poco, Motorola, iPhone..." />
-      <div class="dlist" id="dList"></div>
-    </div>
-    <div class="card">
-      <h3 id="dTitle" style="font-family:var(--fd);font-size:1.85rem"></h3>
-      <small id="dMeta" style="color:var(--mut)"></small>
-      <div class="dcmp" id="dCmp"></div>
-      <ul class="notes" id="dNotes"></ul>
-    </div>
-  </div>
-</div></section>
-
-<section class="sec" id="hud"><div class="wrap">
-  <div class="sh row"><div><div class="kick">Acomodo ergonómico</div><h2>Diseños de HUD / Botones</h2><p class="sd">Compatibles con Normal y MAX. Toca cualquier botón para ver sus detalles.</p></div>
-    <div class="seg"><button class="sbtn on" data-hud="2">2 dedos</button><button class="sbtn" data-hud="3">3 dedos</button><button class="sbtn" data-hud="4">4 dedos</button></div>
-  </div>
-  <div class="g2 hud">
-    <div class="card"><h3 id="hTitle" style="font-family:var(--fd);font-size:1.5rem"></h3><p id="hDesc" class="sd" style="margin:4px 0 14px"></p><div class="hscr" id="hCanvas"></div></div>
-    <div class="card"><div id="hDetail"></div><div class="btns"><button class="bs" id="btnCopyHud">Copiar guía de este HUD</button></div></div>
-  </div>
-</div></section>
-
-<section class="sec" id="entrenar"><div class="wrap">
-  <div class="sh row"><div><div class="kick">Práctica legal diaria</div><h2 id="trTitle">Rutina de 10 minutos · Normal</h2><p class="sd">Levantamiento de mira y control de retroceso por versión.</p></div><strong id="trDone" style="color:var(--acs);font-size:.9rem"></strong></div>
-  <div class="g2 tr">
-    <div class="card tcard">
-      <div class="ring">
-        <svg viewBox="0 0 210 210"><circle class="rt" cx="105" cy="105" r="92"/><circle class="rp" id="rp" cx="105" cy="105" r="92" stroke-dasharray="578.05" stroke-dashoffset="0"/></svg>
-        <div class="rc"><b class="tab" id="tDig">02:00</b><span id="tPh"></span></div>
-      </div>
-      <div class="tctl">
-        <button class="bp s2" id="tGo">Iniciar ejercicio</button>
-        <button class="bs" id="tNext">Siguiente</button>
-        <button class="bg" id="tRst">Reiniciar</button>
-      </div>
-    </div>
-    <div class="card" id="drills"></div>
-  </div>
-</div></section>
-
-<section class="sec" id="consejos"><div class="wrap">
-  <div class="sh row"><div><div class="kick">Juego limpio</div><h2>Consejos sin hacks</h2><p class="sd">Cómo pegar capa, rushear y posicionarte mejor en el modo activo.</p></div>
-    <div class="seg"><button class="sbtn on" data-tf="all">Todos</button><button class="sbtn" data-tf="capa">Pegar capa</button><button class="sbtn" data-tf="rush">Rush</button><button class="sbtn" data-tf="pos">Posicionamiento</button></div>
-  </div>
-  <div class="tgrid" id="tips"></div>
-</div></section>
+<main id="inicio">
+<section class="hero">
+<div class="hbg" aria-hidden="true"><div class="hbgl bn"></div><div class="hbgl bm2"></div></div>
+<div class="cx hi">
+<div>
+<div class="hb">
+<div class="lf"><svg viewBox="0 0 100 100" width="100%" height="100%" aria-label="Zeus XP"><defs><linearGradient id="zl" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient><linearGradient id="zr" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fde047"/><stop offset="100%" stop-color="#ca8a04"/></linearGradient></defs><rect width="100" height="100" fill="#090e1a"/><polygon points="50,8 88,29 88,71 50,92 12,71 12,29" fill="#0f172a" stroke="url(#zr)" stroke-width="3"/><path d="M50,8 L12,29 L12,71 L50,92 Z" fill="rgba(37,99,235,.22)" stroke="url(#zl)" stroke-width="2.5"/><path d="M54,18 L28,54 H48 L43,82 L73,45 H52 Z" fill="url(#zr)" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/><path d="M54,18 L28,54 H48 L46,66 L50,45 H52 Z" fill="url(#zl)" opacity=".85"/></svg></div>
+<div><p class="kk">Panel legal de entrenamiento y configuración</p><h1 class="ht">ZEUS <span class="ac">XP</span> · <span id="hMode" class="ac">Free Fire Normal</span></h1></div>
+</div>
+<p class="hs" id="hSub">Respuesta ágil y control estable para levantar mira en equipos de gama baja, media y alta.</p>
+<div class="hm"><span>Sin aimbot</span>·<span>Sin auto-headshot</span>·<span>No modifica el juego</span>·<span>Perfiles independientes</span></div>
+</div>
+<div class="mp">
+<div class="mpl"><span>Elige tu versión de Free Fire</span><strong id="mLbl">Free Fire Normal</strong></div>
+<div class="mg">
+<button type="button" class="mb on" data-t="normal" aria-pressed="true"><span class="mbt">FREE FIRE NORMAL</span><span class="mbs">Tema azul · Perfil propio</span></button>
+<button type="button" class="mb" data-t="max" aria-pressed="false"><span class="mbt">FREE FIRE MAX</span><span class="mbs">Tema dorado · Perfil propio</span></button>
+</div>
+<div class="ms" id="mStat"><span>Normal: Predeterminada</span><span>MAX: Predeterminada</span></div>
+</div>
+</div>
+</section>
+<section class="sec" id="sensibilidad"><div class="cx">
+<div class="shd sp"><div><p class="kk">Configuración personalizada</p><h2 class="st" id="sHead">Sensibilidad para Free Fire Normal</h2><p class="sd" id="sNote"></p></div><div class="sg" id="preGrp"></div></div>
+<div class="gs">
+<div class="pn"><div class="sl" id="slList"></div></div>
+<aside class="pn"><h3 style="font-family:var(--fd);font-size:1.5rem;font-weight:800">Resumen activo</h3><div class="kv" id="sumKv"></div>
+<div class="bsk">
+<button type="button" class="bp" id="svBtn">Guardar mi configuración de Normal</button>
+<button type="button" class="bsec" id="shMain">Compartir mi sensibilidad</button>
+<button type="button" class="bg" id="svOth">Guardar también la otra versión</button>
+<button type="button" class="bg" id="rsBtn">Restablecer valores base</button>
+</div><div class="snote" id="svTs"></div></aside>
+</div></div></section>
+<section class="sec" id="dpi"><div class="cx">
+<div class="shd"><p class="kk">Ajuste seguro por dispositivo</p><h2 class="st">DPI recomendado según tu celular</h2><p class="sd">49 modelos reales con Galaxy A11 incluido. Agrega tu propio equipo y guárdalo en este navegador.</p></div>
+<div class="dg2">
+<div class="pn">
+<label for="dSrc" class="lbl">Busca tu marca o modelo (ej. Galaxy A11)</label>
+<input type="search" id="dSrc" class="inp" placeholder="Ej: Galaxy A11, Redmi Note 13, Poco, iPhone..." autocomplete="off"/>
+<div class="dlist" id="dList"></div>
+<details class="addd" id="addDet"><summary><span>+ Agregar mi propio dispositivo</span><span>▾</span></summary>
+<form class="addf" id="addF">
+<div class="fg2"><input id="nBr" class="inp" placeholder="Marca (ej: Samsung)" required maxlength="30"/><input id="nMd" class="inp" placeholder="Modelo (ej: Galaxy A11)" required maxlength="40"/></div>
+<div class="fg2"><select id="nTr" class="sel"><option>Gama baja</option><option selected>Gama media</option><option>Gama alta</option><option>iOS</option></select><input id="nMx" type="number" class="inp" placeholder="Tope seguro (720)" min="100" max="1200" value="720" required/></div>
+<div class="fg2"><input id="nDn" type="number" class="inp" placeholder="DPI Normal (640)" min="100" max="1200" value="640" required/><input id="nDm" type="number" class="inp" placeholder="DPI MAX (690)" min="100" max="1200" value="690" required/></div>
+<button type="submit" class="bp">Guardar mi dispositivo</button>
+</form></details>
+</div>
+<div class="pn">
+<p class="kk">Comparativa para el modelo elegido</p>
+<h3 id="dTit" style="font-family:var(--fd);font-size:1.85rem;font-weight:800;margin-top:4px">Samsung Galaxy A11</h3>
+<p id="dMet" style="font-size:.85rem;color:var(--im);margin-top:3px"></p>
+<div class="dcmp" id="dCmp"></div>
+<ul class="nl" id="dNot"></ul>
+</div></div></div></section>
+<section class="sec" id="hud"><div class="cx">
+<div class="shd sp"><div><p class="kk">Acomodo ergonómico</p><h2 class="st">Diseños de HUD / Botones</h2><p class="sd">Arrastra cualquier botón para acomodarlo a tu mano. Se guarda automáticamente por cantidad de dedos.</p></div>
+<div class="sg"><button type="button" class="sb on" data-ht="2">2 dedos</button><button type="button" class="sb" data-ht="3">3 dedos</button><button type="button" class="sb" data-ht="4">4 dedos</button></div></div>
+<div class="hl">
+<div class="pn"><h3 id="hTit" style="font-family:var(--fd);font-size:1.5rem;font-weight:800"></h3><p id="hDsc" style="font-size:.88rem;color:var(--im);margin:4px 0 14px"></p><div class="hc" id="hCvs"></div><p style="margin-top:10px;font-size:.8rem;color:var(--im)">Arrastra para mover · Toca para ajustar tamaño y transparencia</p></div>
+<aside class="pn"><div id="hDet"></div><div class="hms" id="hSl"></div><div class="bsk"><button type="button" class="bp" id="svHud">Guardar mi HUD</button><button type="button" class="bsec" id="cpHud">Copiar guía de este HUD</button><button type="button" class="bg" id="rsHud">Restablecer este HUD</button></div></aside>
+</div></div></section>
+<section class="sec" id="entrenamiento"><div class="cx">
+<div class="shd sp"><div><p class="kk">Práctica legal diaria</p><h2 class="st" id="rHead">Rutina de 10 minutos · Free Fire Normal</h2><p class="sd">Ejercicios de levantamiento de mira limpio y control de retroceso independientes por versión.</p></div><p id="dDone" style="font-size:.88rem;font-weight:700;color:var(--as)"></p></div>
+<div class="tg">
+<div class="pn tc"><div class="rw"><svg class="rs" viewBox="0 0 210 210"><circle class="rt" cx="105" cy="105" r="92"/><circle class="rp" id="rProg" cx="105" cy="105" r="92" stroke-dasharray="578.05" stroke-dashoffset="0"/></svg><div class="rc"><span class="tdig tab" id="tDig">02:00</span><span class="tph" id="tPh">Calentamiento</span></div></div>
+<div class="tctl"><button type="button" class="bp s2" id="tTog">Iniciar ejercicio</button><button type="button" class="bsec" id="tNxt">Siguiente</button><button type="button" class="bg" id="tRst">Reiniciar</button><button type="button" class="bg s2" id="tSnd">Sonido activo</button></div></div>
+<div class="pn" id="drList"></div>
+</div>
+<div class="pn trp">
+<div class="shd sp" style="margin-bottom:8px"><div><p class="kk">Práctica interactiva</p><h3 style="font-family:var(--fd);font-size:1.7rem;font-weight:800">Entrenador de reflejos y arrastre (30s)</h3><p class="sd">Toca cada blanco rojo apenas aparezca para entrenar velocidad de reacción con tu pulgar o mouse.</p></div><button type="button" class="bsec" id="trStart" style="width:auto;min-width:165px">Empezar ronda</button></div>
+<div class="trs"><div class="ts"><span>Aciertos</span><strong class="tab" id="trH">0</strong></div><div class="ts"><span>Racha actual</span><strong class="tab" id="trS">0</strong></div><div class="ts"><span>Reacción prom.</span><strong class="tab" id="trA">0 ms</strong></div><div class="ts"><span>Récord</span><strong class="tab" id="trB">0</strong></div></div>
+<div class="tb" id="trBd"><button type="button" class="tt" id="trTg" hidden aria-label="Blanco"></button><div class="tov" id="trOv"><h4 id="trOT" style="font-family:var(--fd);font-size:1.7rem">Listo para practicar</h4><p id="trOD" style="font-size:.89rem;color:var(--is)">Ronda de 30 segundos. Cada acierto cambia el blanco al instante.</p><button type="button" class="bp" id="trOB" style="width:auto;min-width:185px">Iniciar 30 segundos</button></div></div>
+</div></div></section>
+<section class="sec" id="armas"><div class="cx">
+<div class="shd sp"><div><p class="kk">Control real sin ayudas externas</p><h2 class="st">Guía de control de retroceso por arma</h2><p class="sd">Curva de arrastre sugerida y duración ideal de ráfaga adaptadas al modo activo.</p></div>
+<div class="sg"><button type="button" class="sb on" data-wf="all">Todas</button><button type="button" class="sb" data-wf="escopeta">Escopetas</button><button type="button" class="sb" data-wf="smg">SMG</button><button type="button" class="sb" data-wf="ar">Rifles</button><button type="button" class="sb" data-wf="pistola">Pistola</button><button type="button" class="sb" data-wf="sniper">Francotirador</button></div></div>
+<div class="wg" id="wGrid"></div></div></section>
+<section class="sec" id="consejos"><div class="cx">
+<div class="shd sp"><div><p class="kk">Juego limpio y estrategia</p><h2 class="st">Consejos para mejorar sin hacks</h2><p class="sd">Técnicas reales de disparo a la cabeza, rush y posicionamiento adaptadas al modo activo.</p></div>
+<div class="sg"><button type="button" class="sb on" data-tf="all">Todos</button><button type="button" class="sb" data-tf="capa">Pegar capa</button><button type="button" class="sb" data-tf="rush">Rush</button><button type="button" class="sb" data-tf="posicion">Posicionamiento</button></div></div>
+<div class="tpg" id="tGrid"></div></div></section>
 </main>
-
-<footer><div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px"><span>Zeus XP · Panel legal de entrenamiento.</span><span>Sin diamantes, hacks ni modificación del juego.</span></div></footer>
-
-<nav class="bnav"><a href="#sensi">Sensi</a><a href="#dpi">DPI</a><a href="#hud">HUD</a><a href="#entrenar">Entrenar</a><a href="#consejos">Consejos</a></nav>
-
-<div class="modal" id="modal"><div class="msheet">
-  <div style="display:flex;justify-content:space-between;align-items:center"><h3 style="font-family:var(--fd);font-size:1.6rem">Compartir mi sensibilidad</h3><button class="step" id="mClose" aria-label="Cerrar">×</button></div>
-  <textarea id="mTxt" readonly></textarea>
-  <div class="btns" style="margin-top:0">
-    <button class="bp" id="mCopy">Copiar sensibilidad</button>
-    <button class="bs" id="mLink">Copiar enlace cargable</button>
-    <button class="bg" id="mNat">Compartir en WhatsApp / Apps</button>
-  </div>
+<footer class="ft"><div class="cx fti"><span>Zeus XP · Herramienta legal de configuración y entrenamiento personal.</span><span>No ofrece diamantes, hacks ni modifica archivos de Free Fire.</span></div></footer>
+<nav class="bb" aria-label="Navegación móvil">
+<a href="#sensibilidad" class="tbtn on" data-nav="sensibilidad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>Sensi</a>
+<a href="#dpi" class="tbtn" data-nav="dpi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></svg>DPI</a>
+<a href="#hud" class="tbtn" data-nav="hud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg>HUD</a>
+<a href="#entrenamiento" class="tbtn" data-nav="entrenamiento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>Entrenar</a>
+<a href="#consejos" class="tbtn" data-nav="consejos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 1 4 12.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26A7 7 0 0 1 12 2zM9 21h6"/></svg>Consejos</a>
+</nav>
+<div class="mbk" id="shMod" aria-hidden="true"><div class="msh" role="dialog" aria-modal="true">
+<div style="display:flex;justify-content:space-between;align-items:center"><h3 style="font-family:var(--fd);font-size:1.6rem;font-weight:800">Compartir mi sensibilidad</h3><button type="button" class="dx" id="clSh" aria-label="Cerrar" style="width:40px;height:40px;font-size:1.2rem">×</button></div>
+<textarea class="sprev" id="shPrev" readonly></textarea>
+<div class="bsk" style="margin-top:0"><button type="button" class="bp" id="cpTx">Copiar sensibilidad</button><button type="button" class="bsec" id="cpLk">Copiar enlace cargable</button><button type="button" class="bg" id="natSh">Compartir en WhatsApp / Apps</button></div>
 </div></div>
-<div class="toast" id="toast"></div>
-
+<div class="tst" id="toast" role="status" aria-live="polite"></div>
 <script>
-const META={normal:{t:'Free Fire Normal',s:'Normal',d:'Respuesta ágil y control estable para levantar mira.',e:'Ajustada para el toque clásico de Free Fire Normal.'},max:{t:'Free Fire MAX',s:'MAX',d:'Precisión fina y control de retroceso para animaciones HD.',e:'Ajustada para Free Fire MAX con compensación en General y Punto Rojo.'}};
-const FIELDS=[['general','Sensibilidad General',0,200,''],['redDot','Punto Rojo',0,200,''],['scope2x','Mira x2',0,200,''],['scope4x','Mira x4',0,200,''],['sniper','Mira Francotirador',0,200,''],['freeLook','Cámara Libre',0,200,''],['fireButton','Botón de Disparo',35,85,'%']];
-const DEF={normal:{general:186,redDot:168,scope2x:156,scope4x:142,sniper:82,freeLook:145,fireButton:46,pos:'Media',p:'eq'},max:{general:194,redDot:176,scope2x:162,scope4x:148,sniper:88,freeLook:152,fireButton:42,pos:'Baja',p:'eq'}};
-const PRES={normal:{eq:['Equilibrada',DEF.normal],rush:['Rush corta',{general:198,redDot:184,scope2x:164,scope4x:144,sniper:78,freeLook:160,fireButton:44,pos:'Baja'}],pre:['Larga',{general:174,redDot:156,scope2x:152,scope4x:148,sniper:92,freeLook:132,fireButton:52,pos:'Media'}]},max:{eq:['Equilibrada',DEF.max],rush:['Rush corta',{general:200,redDot:192,scope2x:172,scope4x:152,sniper:82,freeLook:168,fireButton:39,pos:'Baja'}],pre:['Larga',{general:182,redDot:164,scope2x:160,scope4x:154,sniper:98,freeLook:138,fireButton:48,pos:'Media'}]}};
-const DPI=[
-  ['sam-a14','Samsung','Galaxy A14 / A15','Baja',620,680,720,'Puntero al 80% y animaciones 0.5x.'],
-  ['sam-a34','Samsung','Galaxy A34 / A35','Media',580,640,760,'Activa 120 Hz solo si no calienta.'],
-  ['sam-a54','Samsung','Galaxy A54 / A55','Media',600,660,800,'Desactiva sensibilidad táctil extra.'],
-  ['sam-s24','Samsung','Galaxy S23 / S24','Alta',540,590,820,'Gráficos estándar/ultra con FPS estables.'],
-  ['xia-rn13','Xiaomi','Redmi Note 12 / 13','Media',640,700,780,'Game Turbo en sensibilidad media-alta.'],
-  ['xia-px6','Xiaomi','Poco X6 / F5 / F6','Alta',580,640,800,'Evita pasar de 760 DPI para mayor control.'],
-  ['xia-13c','Xiaomi','Redmi 12 / 13C','Baja',680,720,740,'Cierra apps en segundo plano en MAX.'],
-  ['mot-g54','Motorola','Moto G54 / G84','Media',620,680,760,'Ahorro de batería apagado al jugar.'],
-  ['mot-e40','Motorola','Edge 40 / 50','Alta',560,620,800,'Usa Modo Juego con respuesta equilibrada.'],
-  ['inf-h40','Infinix','Hot 40 / Note 30 / 40','Media',650,710,760,'Desactiva gestos de 3 dedos en partida.'],
-  ['tec-s20','Tecno','Spark 20 / Pova 5','Media',640,700,750,'Activa Panther Engine y animaciones 0.5x.'],
-  ['rea-c55','Realme','Realme C55 / C67','Media',630,690,760,'Mantén ancho mínimo debajo de 760.'],
-  ['opp-a58','Oppo','Oppo A58 / Reno 10','Media',610,670,780,'Modo rendimiento equilibrado.'],
-  ['ios','Apple','iPhone 11–15 (iOS)','iOS',120,120,120,'Usa Control por botón → Velocidad del cursor 120 (Refinado).',1],
-  ['gen-l','Genérico','Otro celular Gama Baja','Baja',660,700,720,'Prioriza FPS antes que DPI alto.'],
-  ['gen-m','Genérico','Otro celular Gama Media','Media',600,660,760,'Si pasa la cabeza, baja 30 DPI.'],
-  ['gen-h','Genérico','Otro celular Gama Alta','Alta',550,600,800,'DPI moderado da más precisión constante.']
-];
-const HUD={
-  2:{t:'2 dedos (Clásico)',d:'Comodidad total para dominar el levantamiento en J.',b:[['joy','Mover',16,74,68,45,'Pulgar izq.','Compacto para girar rápido.'],['wall','Pared',12,47,46,75,'Pulgar izq.','Pared rápida tras disparar.'],['fire','Disparo',83,70,58,80,'Pulgar der.','Deja espacio libre arriba para levantar mira.',1],['scope','Mira',92,43,46,75,'Pulgar der.','Al alcance para zoom medio.'],['jump','Saltar',93,61,44,72,'Pulgar der.','Enlaza salto + escopeta.'],['crouch','Agachar',74,84,46,75,'Pulgar der.','Ideal para pared agachado.'],['wp','Armas',84,15,52,85,'Pulgar der.','Cambio limpio entre disparos.']]},
-  3:{t:'3 dedos (Táctico)',d:'Añade índice izquierdo para disparar mientras miras.',b:[['fireL','Disp. I',14,20,54,78,'Índice izq.','Dispara sin soltar cámara.',1],['joy','Mover',16,74,66,40,'Pulgar izq.','Opacidad baja para mejor vista.'],['wall','Pared',25,44,48,82,'Pulgar izq.','Rápida tras soltar disparo izq.'],['fire','Disp. D',82,71,56,80,'Pulgar der.','Botón principal para subir mira.',1],['crouch','Agachar',71,84,46,78,'Pulgar der.','Combo disparo + agachar + pared.'],['jump','Saltar',92,58,46,75,'Pulgar der.','Giros en espacios abiertos.'],['scope','Mira',92,38,46,76,'Pulgar der.','Quick-scope junto al disparo izq.'],['wp','Armas',84,15,54,88,'Pulgar der.','Tamaño cómodo para no fallar.']]},
-  4:{t:'4 dedos (Competitivo)',d:'Control total de movimiento, agache, mira y pared.',b:[['fireL','Disp. I',14,19,54,80,'Índice izq.','Dispara sin frenar puntería.',1],['swap','Cambio',26,20,44,78,'Índice izq.','Cambio rápido M1887 / AWM.'],['joy','Mover',16,74,62,36,'Pulgar izq.','Respuesta rápida al strafe.'],['wall','Pared',26,54,50,84,'Pulgar izq.','Pared inmediata tras ráfaga.'],['crouch','Agachar',86,19,48,82,'Índice der.','Agáchate mientras apuntas.'],['scope','Mira',74,20,46,80,'Índice der.','Zoom sin soltar pulgar.'],['jump','Saltar',92,54,46,78,'Pulgar der.','Salto táctico en rush.'],['fire','Disp. D',82,72,52,80,'Pulgar der.','Compacto para barrido limpio.',1],['wp','Armas',54,13,46,80,'Índice der.','Libera las esquinas.']]}
-};
-const TR={
-  normal:[['n1','Calentamiento de arrastre',120,'20 tiros cortos con Desert Eagle del pecho hacia arriba.','Velocidad uniforme desde abajo del botón.'],['n2','Levantamiento en J',180,'Con MP40/M1887 arrastra suave hacia el lado del rival y arriba.','Suelta cada 4–5 balas para reiniciar dispersión.'],['n3','Control de retroceso AR',180,'Ráfagas de 6 balas con SCAR/AK desde cobertura.','Si pasa la cabeza baja Punto Rojo 6–10 puntos.'],['n4','Disparo + pared + giro',120,'1 tiro limpio, pared inmediata y paso lateral.','Fija memoria muscular en movimiento.']],
-  max:[['m1','Calentamiento de mira precisa',120,'M500 y Desert Eagle priorizando 1 tiro limpio.','En MAX acorta el arrastre un 10%.'],['m2','Levantamiento recto y diagonal',180,'Con M1887/UMP practica sobre objetivos en movimiento.','Botón algo menor evita frenarte en el borde.'],['m3','Ráfagas M1887 / MP40',180,'Series de 5 tiros pisando firme al disparar.','Si queda en pecho sube General +4 o DPI +20.'],['m4','Pico lateral + reseteo',120,'Asoma por la derecha, dispara corto y vuelve a cubrirte.','Constancia antes que fuerza brusca.']]
-};
+const META={normal:{short:'Normal',title:'Free Fire Normal',tag:'Respuesta ágil y control estable para levantar mira en equipos de gama baja, media y alta.',note:'Sensibilidad calibrada para el toque clásico de Free Fire Normal (menos inercia en cámara y barrido más rápido).'},max:{short:'MAX',title:'Free Fire MAX',tag:'Precisión fina y control de retroceso para animaciones mejoradas, texturas HD y tasas de FPS estables.',note:'Sensibilidad ajustada para Free Fire MAX (ligera compensación en General y Punto Rojo para estabilizar el cabezazo).'}};
+const FLD=[['general','Sensibilidad General','Movimiento y arrastre base',0,200,''],['redDot','Punto Rojo','Rifles y subfusiles sin zoom',0,200,''],['scope2x','Mira x2','Combates de media distancia',0,200,''],['scope4x','Mira x4','Larga distancia y control AR',0,200,''],['sniper','Mira Francotirador','AWM, M82B y Kar98K',0,200,''],['freeLook','Cámara Libre','Vista 360° al rotar o correr',0,200,''],['fireButton','Botón de Disparo','Tamaño recomendado (%)',35,85,'%']];
+const DEF={normal:{general:186,redDot:168,scope2x:156,scope4x:142,sniper:82,freeLook:145,fireButton:46,firePosition:'Media',preset:'equilibrada'},max:{general:194,redDot:176,scope2x:162,scope4x:148,sniper:88,freeLook:152,fireButton:42,firePosition:'Baja',preset:'equilibrada'}};
+const PRE={normal:{equilibrada:['Equilibrada',186,168,156,142,82,145,46,'Media'],rush:['Rush corta',198,184,164,144,78,160,44,'Baja'],precision:['Media / larga',174,156,152,148,92,132,52,'Media'],control:['Control suave',162,148,138,126,70,120,56,'Alta']},max:{equilibrada:['Equilibrada',194,176,162,148,88,152,42,'Baja'],rush:['Rush corta',200,192,172,152,82,168,39,'Baja'],precision:['Media / larga',182,164,160,154,98,138,48,'Media'],control:['Control suave',170,154,146,134,74,128,52,'Media']}};
+const DEVS=[
+["samsung-a11","Samsung","Galaxy A11","Gama baja",650,690,360,720,"En Galaxy A11 usa gráficos Suaves en ambos juegos, escala de animación 0.5x y botón de disparo de 44–48%. Sube DPI de 20 en 20.",0],
+["samsung-a03","Samsung","Galaxy A03 / A03s / A03 Core","Gama baja",670,710,360,720,"Cierra apps en segundo plano y activa modo juego básico.",0],
+["samsung-a04","Samsung","Galaxy A04 / A04e / A04s","Gama baja",660,700,360,720,"Velocidad del puntero al 85% para compensar pantalla de 60 Hz.",0],
+["samsung-a05","Samsung","Galaxy A05 / A05s","Gama baja",640,690,360,740,"En A05s mantén 90 Hz solo si no hay tirones al rushear.",0],
+["samsung-a10","Samsung","Galaxy A10 / A10s","Gama baja",660,700,360,700,"En equipos de 2–3 GB RAM, prioriza Free Fire Normal en gráficos Suaves.",0],
+["samsung-a12","Samsung","Galaxy A12 / A13","Gama baja",640,690,360,720,"Desactiva animaciones innecesarias para respuesta táctil constante.",0],
+["samsung-a14","Samsung","Galaxy A14 / A15","Gama baja",620,680,384,740,"Velocidad del puntero al 80% y escala de animación en 0.5x.",0],
+["samsung-a20","Samsung","Galaxy A20 / A20s / A21s","Gama baja",650,695,360,720,"Si sientes el tacto lento, limpia la pantalla y sube General +6.",0],
+["samsung-a22","Samsung","Galaxy A22 / A23 / A24","Gama media",610,665,384,760,"Ideal probar primero 610 en Normal y ajustar de 15 en 15.",0],
+["samsung-a32","Samsung","Galaxy A32 / A33","Gama media",600,655,411,760,"Mantén brillo estable y evita jugar cargando el equipo.",0],
+["samsung-a34","Samsung","Galaxy A34 / A35","Gama media",580,640,411,760,"Activa 120 Hz solo si mantiene estabilidad sin calentar.",0],
+["samsung-a51","Samsung","Galaxy A51 / A52 / A53","Gama media",600,650,411,780,"Pantalla AMOLED responde limpio con barridos cortos.",0],
+["samsung-a54","Samsung","Galaxy A54 / A55","Gama media",600,660,411,800,"Desactiva sensibilidad táctil extra para evitar sobre-arrastre.",0],
+["samsung-a71","Samsung","Galaxy A71 / A72 / A73","Gama media",590,645,411,780,"Por pantalla grande, usa botón de disparo entre 44% y 50%.",0],
+["samsung-m12","Samsung","Galaxy M12 / M13 / M14","Gama baja",640,690,360,740,"Baja efectos de sombra para sostener FPS estables en escuadra.",0],
+["samsung-s20fe","Samsung","Galaxy S20 FE / S21 FE / S22","Gama alta",560,615,411,820,"Con 120 Hz estables no necesitas pasar de 650 DPI.",0],
+["samsung-s23","Samsung","Galaxy S23 / S24 / Ultra","Gama alta",540,590,411,820,"Usa gráficos estándar o ultra en 60/90 FPS con respuesta limpia.",0],
+["xiaomi-9a","Xiaomi","Redmi 9A / 9C / 10A","Gama baja",690,720,360,720,"Mantén almacenamiento libre y gráficos Suaves para evitar trabones.",0],
+["xiaomi-10c","Xiaomi","Redmi 10C / 12C","Gama baja",660,705,360,740,"En Game Turbo usa sensibilidad táctil media-alta.",0],
+["xiaomi-r13c","Xiaomi","Redmi 12 / 13C / A3","Gama baja",680,720,360,740,"Cierra apps en segundo plano y usa gráficos suaves en MAX.",0],
+["xiaomi-rn8","Xiaomi","Redmi Note 8 / Note 9","Gama baja",650,700,392,760,"Animaciones 0.5x y modo rendimiento al abrir el juego.",0],
+["xiaomi-rn10","Xiaomi","Redmi Note 10 / Note 11","Gama media",630,685,392,780,"Evita pasar de 760 para no reiniciar MIUI.",0],
+["xiaomi-rn12","Xiaomi","Redmi Note 12 / 13","Gama media",640,700,392,780,"En Game Turbo, ajusta sensibilidad continua a nivel medio-alto.",0],
+["xiaomi-poco-m","Xiaomi","Poco M4 / M5 / M6 Pro","Gama media",620,680,392,780,"Respuesta continua alta y resistencia al toque baja.",0],
+["xiaomi-poco-x3","Xiaomi","Poco X3 / X4 / X5 Pro","Gama media",600,660,392,800,"Buen balance en 600/660 con botón de disparo de 42%.",0],
+["xiaomi-poco-x6","Xiaomi","Poco X6 / X6 Pro","Gama alta",590,650,400,820,"Respuesta táctil alta en Game Turbo; evita pasar de 760 DPI.",0],
+["xiaomi-poco-f5","Xiaomi","Poco F4 / F5 / F6","Gama alta",560,610,392,800,"Menor DPI te dará mayor estabilidad al levantar en línea recta.",0],
+["moto-e13","Motorola","Moto E13 / E20 / E22","Gama baja",670,710,360,720,"Usa Free Fire Normal en gráficos Suaves para mejor fluidez.",0],
+["moto-g22","Motorola","Moto G13 / G22 / G32","Gama baja",640,690,360,740,"Velocidad del puntero al 85% y ahorro de batería apagado.",0],
+["moto-g54","Motorola","Moto G54 / G72 / G84","Gama media",620,680,392,760,"Mantén pantalla a 90 Hz o 120 Hz con ahorro de energía apagado.",0],
+["moto-edge40","Motorola","Edge 30 / Edge 40 / Edge 50","Gama alta",560,620,411,800,"Activa Modo Juego con respuesta táctil equilibrada.",0],
+["infinix-smart8","Infinix","Smart 7 / Smart 8 / Hot 12","Gama baja",670,710,360,720,"Cierra ventanas flotantes para evitar caída de FPS.",0],
+["infinix-hot40","Infinix","Hot 30 / Hot 40 / Note 30 / Note 40","Gama media",650,710,360,760,"Desactiva gestos de 3 dedos durante la partida para no bloquear el HUD.",0],
+["infinix-gt20","Infinix","GT 10 Pro / GT 20 Pro","Gama alta",580,635,392,800,"Prioriza tasa estable y arrastre corto con escopetas.",0],
+["tecno-spark10","Tecno","Spark 10 / Spark 10C","Gama baja",660,705,360,730,"Gráficos suaves + botón medio (46%) para mayor constancia.",0],
+["tecno-spark20","Tecno","Spark 20 / Camon 20 / Pova 5 / Pova 6","Gama media",640,700,360,750,"Activa Panther Engine y usa animaciones del sistema en 0.5x.",0],
+["realme-c33","Realme","Realme C30 / C33 / C53","Gama baja",660,700,360,730,"Reduce efectos en MAX o juega Normal para FPS firmes.",0],
+["realme-c55","Realme","Realme C55 / C67 / 11","Gama media",630,690,360,760,"Mantén el ancho mínimo por debajo de 760 para evitar reinicios.",0],
+["realme-gt","Realme","Realme GT Neo / GT 5 / GT 6","Gama alta",560,610,411,800,"Alta frecuencia de muestreo táctil requiere menos DPI.",0],
+["oppo-a17","Oppo","Oppo A17 / A38 / A57","Gama baja",645,695,360,740,"Usa escala de animación 0.5x y evita sobrecalentamiento.",0],
+["oppo-a58","Oppo","Oppo A58 / A78 / Reno 10","Gama media",610,670,392,780,"Configura el espacio de juego en modo rendimiento equilibrado.",0],
+["vivo-y16","Vivo","Vivo Y16 / Y22","Gama baja",650,700,360,740,"Cierra notificaciones flotantes al practicar en entrenamiento.",0],
+["vivo-y27","Vivo","Vivo Y27 / Y36 / V29","Gama media",600,660,392,780,"Velocidad del puntero en 80% y modo Ultra Juego activo.",0],
+["honor-x6","Honor","Honor X6 / X7 / X8 / Magic Lite","Gama media",625,680,384,760,"Desactiva ahorro inteligente para que no baje la tasa táctil.",0],
+["iphone-old","Apple","iPhone 7 / 8 / SE / XR","iOS",115,120,0,120,"Usa Control por botón → Velocidad del cursor 115–120 (Refinado) y sensibilidad general alta.",1],
+["iphone-std","Apple","iPhone 11 / 12 / 13 / 14 / 15 / 16","iOS",120,120,0,120,"En iPhone no existe DPI clásico: usa Control por botón → Precisión → Velocidad del cursor 120 (Refinado) y sensibilidad del juego +5.",1],
+["generic-low","Genérico","Otro celular Gama Baja (2–4 GB RAM)","Gama baja",660,700,360,720,"Prioriza FPS estables antes que DPI alto; prueba subir de 20 en 20.",0],
+["generic-mid","Genérico","Otro celular Gama Media (6–8 GB RAM)","Gama media",600,660,392,760,"Ajuste inicial seguro. Si la mira pasa la cabeza, baja 30 de DPI.",0],
+["generic-high","Genérico","Otro celular Gama Alta (12+ GB RAM)","Gama alta",550,600,411,800,"Pantallas rápidas responden mejor con DPI moderado y muñeca constante.",0]
+].map(([id,brand,model,tier,normalDpi,maxDpi,nativeDpi,maxSafe,pointerTip,i])=>({id,brand,model,tier,normalDpi,maxDpi,nativeDpi,maxSafe,pointerTip,isIOS:!!i}));
+const WPNS=[
+["m1887","M1887","escopeta","Escopeta","Corta","1–2 tiros","Arrastre en J corto y rápido","M 40 78 Q 52 72 52 50 T 50 18","Empieza debajo del pecho y suelta rápido hacia arriba; cambia a pared tras el 2.º tiro.","Haz el arrastre un poco más recto y compacto para evitar pasarte sobre la cabeza."],
+["m1014","M1014","escopeta","Escopeta","Corta","2–3 tiros","Subida recta escalonada","M 50 80 L 50 56 L 46 38 L 52 20","Suelta 1 segundo entre rondas si no cae en los primeros 3 disparos.","Usa estabilidad firme del pie antes de presionar para cerrar perdigones."],
+["mp40","MP40","smg","SMG","Corta","5–7 balas","Curva suave continua arriba","M 44 80 C 44 62, 58 46, 52 18","Excelente con General 185–198; corta la ráfaga cuando el retroceso empiece a abrir.","Sube suave al inicio y frena arriba cuando conectes los primeros impactos."],
+["ump","UMP","smg","SMG","Corta / Media","6–8 balas","Arrastre recto constante","M 50 80 L 50 20","Una de las más estables para mantener rojo sostenido a media distancia.","Usa Punto Rojo ligeramente más bajo que MP40 si se va demasiado arriba."],
+["deagle","Desert Eagle","pistola","Pistola","Media","1 tiro","Golpe firme en J limpia","M 38 78 Q 56 72 52 38 L 50 16","No dispares seguido: deja reiniciar la mira entre cada tiro.","Calcula media pausa adicional y suelta en dirección contraria al strafe rival."],
+["scar","SCAR","ar","Rifle AR","Media / Larga","5–6 balas","Ascenso medio con pausa","M 50 80 Q 46 58 50 38 T 54 18","Abre mira x2/x4 y reinicia después de 6 tiros para evitar dispersión lateral.","Acompaña el ritmo del sonido del arma y no mantengas el dedo pegado."],
+["ak47","AK47","ar","Rifle AR","Media / Larga","4–5 balas","Subida controlada + reinicio rápido","M 48 80 Q 60 58 44 38 T 52 18","Tiene mucho retroceso horizontal; haz ráfagas cortas agachado o en cobertura.","Baja Mira x2 y x4 unos 4–6 puntos si el 3.er disparo se abre de lado."],
+["awm","AWM / M82B","sniper","Francotirador","Larga","1 tiro + cambio","Seguimiento suave al objetivo","M 30 56 Q 50 52 68 44","Apunta, dispara y cambia de arma enseguida para no quedar clavado en mira.","Mantén Francotirador entre 82 y 98 para micro-correcciones precisas."]
+].map(([id,name,type,typeLabel,range,burst,dragLabel,path,normal,max])=>({id,name,type,typeLabel,range,burst,dragLabel,path,normal,max}));
 const TIPS=[
-  ['capa','Pegar capa','Coloca la mira antes de disparar','Deja la mira a la altura del pecho o cuello al correr.','Empieza justo bajo el pecho y sube recto.','Empieza apenas más cerca del cuello y acorta el arrastre.'],
-  ['capa','Pegar capa','Controla las ráfagas','Mantener presionado abre el retroceso. Corta cada 4–6 tiros.','Pausa breve entre ráfagas de MP40 y SCAR.','Guíate por el sonido del arma en MAX.'],
-  ['rush','Rush','No entres en línea recta','Avanza en ángulos cortos usando cobertura.','Usa cambios laterales rápidos al doblar.','Pisa firme antes de soltar escopeta.'],
-  ['rush','Rush','Presiona tras hacer daño','Si quitas más de la mitad, avanza para evitar cura.','Pared de flanco para forzar salida.','Lleva botiquín en esquina despejada.'],
-  ['pos','Posicionamiento','Ventaja del lado derecho','En 3.ª persona, asomar a la derecha expone menos cuerpo.','Úsalo en muros, casas y árboles.','Busca terreno alto en zonas abiertas.'],
-  ['pos','Posicionamiento','Rota temprano a zona','Guarda paredes para el cierre final en vez de gastarlas en tormenta.','Conserva al menos 2 paredes para rotar.','Mantén FPS estables bajando efectos si calienta.']
-];
-const rd=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))||f}catch{return f}};
-const S={m:localStorage.getItem('zx_m')==='max'?'max':'normal',cfg:{normal:{...DEF.normal,...rd('zx_n',{})},max:{...DEF.max,...rd('zx_x',{})}},ts:{normal:localStorage.getItem('zx_tn')||'',max:localStorage.getItem('zx_tx')||''},dev:localStorage.getItem('zx_d')||'sam-a54',dq:'',hud:localStorage.getItem('zx_h')||'2',hb:'fire',tf:'all',done:{normal:new Set(rd('zx_dn',[])),max:new Set(rd('zx_dx',[]))},tm:{run:0,iv:null,i:0,rem:120}};
-try{const u=new URLSearchParams(location.search),sm=u.get('mode'),ec=u.get('cfg');if((sm==='normal'||sm==='max')&&ec){S.m=sm;S.cfg[sm]={...DEF[sm],...JSON.parse(decodeURIComponent(atob(ec)))};history.replaceState({},'',location.pathname);}}catch{}
+["capa","Pegar capa","Coloca la mira antes de disparar","La mayoría falla el rojo por corregir tarde. Mientras corres, deja la mira a la altura del pecho o cuello del rival para necesitar menos arrastre.","Con barrido ágil, empieza justo debajo del pecho y sube en un movimiento recto y limpio.","Por la respuesta más suave en animaciones, empieza apenas más cerca del cuello y acorta el arrastre."],
+["capa","Pegar capa","Controla el tiempo de las ráfagas","Mantener presionado el botón abre la dispersión de balas. Corta el disparo cada 4 o 6 tiros, re-centra la mira y vuelve a abrir fuego.","Ideal para MP40 y SCAR: pausa mínima de medio segundo antes del segundo levantamiento.","En MAX el retroceso visual engaña; usa el sonido del arma para marcar el ritmo de cada ráfaga."],
+["rush","Rush","No entres en línea recta al rival","Correr directo hacia una esquina te convierte en un blanco fácil. Avanza en ángulos cortos usando paredes y objetos del mapa como escalones.","Saca provecho de movimientos laterales rápidos con cambio de arma al doblar.","Evita saltar en exceso frente a jugadores con escopeta; pisa firme antes de soltar tu tiro."],
+["rush","Rush","Presiona siempre tras hacer daño","Un rush efectivo nace de la ventaja. Si quitas más de la mitad de la vida, avanza para impedir que el enemigo se cure tranquilo detrás de su pared.","Usa granadas o pared de flanco para obligarlo a salir del lado donde ya tienes ventaja de cámara.","Lleva el botiquín siempre en una esquina despejada y aprovecha cobertura dura para recargar."],
+["posicion","Posicionamiento","Aprovecha la ventaja del lado derecho","Por la cámara en tercera persona, asomarte por el lado derecho de una cobertura expone menos tu cuerpo que salir por el lado izquierdo.","Aplica este hábito en casas, árboles y muros antes de iniciar un duelo a media distancia.","En zonas abiertas con texturas detalladas, busca siempre desnivel alto para facilitar el cabezazo."],
+["posicion","Posicionamiento","Rota temprano hacia zona segura","Quedarte peleando en el borde de la tormenta te deja sin paredes ni tiempo. Mueve tu escuadra con anticipación hacia terreno alto o cobertura firme.","Guarda al menos 2 paredes solo para la última rotación antes del cierre final.","Prioriza FPS estables en cierres con mucha acción bajando efectos innecesarios si calienta el equipo."]
+].map(([category,categoryLabel,title,body,normal,max])=>({category,categoryLabel,title,body,normal,max}));
+const RTNS={
+normal:[
+["n1","Calentamiento de arrastre suave",120,"En entrenamiento, haz 20 disparos cortos con Desert Eagle apuntando al pecho y subiendo en línea recta.","Regla clave: no arrastres con fuerza; mantén una velocidad uniforme desde abajo del botón."],
+["n2","Levantamiento en J (corta distancia)",180,"Con MP40 o M1887, practica mover el botón ligeramente hacia el lado donde camina el enemigo y luego arriba.","Reinicia la mira dejando de disparar cada 4–5 balas para que no se abra el dispersor."],
+["n3","Control de retroceso AR (media distancia)",180,"Usa SCAR o AK en ráfagas de 6 balas. Suelta, re-centra la cruz sobre el objetivo y repite desde cobertura.","Si las balas pasan por encima de la cabeza, baja Punto Rojo entre 6 y 10 puntos."],
+["n4","Disparo + pared + reinicio",120,"Alterna 1 tiro limpio de escopeta, pared inmediata, paso lateral y un nuevo ángulo de salida.","Termina los últimos 30 segundos en movimiento continuo para fijar memoria muscular."]
+].map(([id,title,durationSec,desc,cue])=>({id,title,durationSec,desc,cue})),
+max:[
+["m1","Calentamiento de mira precisa",120,"Con M500 y Desert Eagle en isla de entrenamiento, prioriza 1 tiro controlado antes de acelerar el ritmo.","En MAX el desplazamiento visual es más fluido: acorta el arrastre un 10% al inicio."],
+["m2","Levantamiento recto y diagonal",180,"Practica con M1887 y UMP pasando del muñeco estático a objetivos en movimiento diagonal a la izquierda y derecha.","El botón de disparo ligeramente más pequeño ayuda a que el pulgar no se frene en el borde."],
+["m3","Ráfagas controladas M1887 / MP40",180,"Haz series de 5 tiros: dispara solo al detener tu pie un instante, nunca mientras saltas en el aire.","Si la mira se queda en el pecho en MAX, sube General +4 o DPI +20 de forma gradual."],
+["m4","Pico lateral + reseteo de mira",120,"Sal de cobertura a la derecha (lado con ventaja de cámara), dispara una ráfaga corta y regresa a cubrirte.","Mantén los hombros relajados; la constancia supera a la velocidad brusca."]
+].map(([id,title,durationSec,desc,cue])=>({id,title,durationSec,desc,cue}))
+};
+const HUDS={
+2:{label:'2 dedos',title:'Diseño Clásico de 2 dedos',desc:'Comodidad total para partidas largas. Arrastra cualquier botón para adaptarlo a tu mano y guárdalo.',buttons:[["joy","Mover",16,74,70,45,"Pulgar izquierdo","Joystick compacto (38–42%) para girar más rápido sin trabar el dedo.",0],["wall","Pared",12,47,46,75,"Pulgar izquierdo","Cerca de la zona media izquierda para poner pared al instante tras el disparo.",0],["med","Botiquín",8,28,40,60,"Pulgar izquierdo","Ubicación despejada para curarte detrás de pared sin perder vista.",0],["bag","Mochila",8,63,36,50,"Pulgar izquierdo","Acceso rápido al loot sin invadir el área de movimiento.",0],["fire","Disparo",83,70,58,80,"Pulgar derecho","Deja espacio libre arriba y abajo para levantar la mira sin tocar el borde.",1],["scope","Mira",92,43,46,75,"Pulgar derecho","Al alcance natural para alternar zoom y soltar en media distancia.",0],["jump","Saltar",93,61,44,72,"Pulgar derecho","Fácil de enlazar con disparo en saltos con escopeta.",0],["crouch","Agachar",74,84,46,75,"Pulgar derecho","Junto al botón de disparo para el combo pared agachado.",0],["weapons","Armas",84,15,52,85,"Pulgar derecho","Zona superior derecha clara para cambio de arma entre disparos.",0]].map(([id,label,x,y,size,opacity,finger,tip,f])=>({id,label,x,y,size,opacity,finger,tip,isFire:!!f}))},
+3:{label:'3 dedos',title:'Diseño Táctico de 3 dedos',desc:'Libera el pulgar derecho añadiendo el índice izquierdo para disparar o poner pared mientras mueves cámara.',buttons:[["fireL","Disp. I",14,20,54,78,"Índice izquierdo","Úsalo para ráfagas rápidas con francotirador o disparo mientras ajustas cámara.",1],["joy","Mover",16,74,68,40,"Pulgar izquierdo","Opacidad baja para mejor visibilidad en combates cerrados.",0],["wall","Pared",25,44,48,82,"Pulgar izquierdo","Se activa rápido después de soltar el índice izquierdo.",0],["med","Botiquín",8,46,38,55,"Pulgar izquierdo","Seguro y fuera del recorrido principal del joystick.",0],["fire","Disp. D",82,71,56,80,"Pulgar derecho","Botón principal para levantar mira con SMG, AR y escopetas.",1],["crouch","Agachar",71,84,46,78,"Pulgar derecho","Alineado para encadenar disparo + agachar + pared.",0],["jump","Saltar",92,58,46,75,"Pulgar derecho","Cómodo para hacer giros aéreos en espacios abiertos.",0],["scope","Mira",92,38,46,76,"Pulgar derecho","Perfecto para quick-scope junto al disparo izquierdo.",0],["weapons","Armas",84,15,54,88,"Pulgar derecho","Tamaño medio-alto para no fallar el cambio rápido.",0]].map(([id,label,x,y,size,opacity,finger,tip,f])=>({id,label,x,y,size,opacity,finger,tip,isFire:!!f}))},
+4:{label:'4 dedos',title:'Diseño Competitivo de 4 dedos',desc:'Máximo control de movimiento, agache, mira y pared al mismo tiempo. Arrastra para pulir tus distancias.',buttons:[["fireL","Disp. I",14,19,54,80,"Índice izquierdo","Dispara sin detener tu puntería derecha ni tu movimiento.",1],["swap","Cambio",26,20,44,78,"Índice izquierdo","Ideal para cambio rápido de arma con M1887 o AWM.",0],["joy","Mover",16,74,64,36,"Pulgar izquierdo","Pequeño para responder inmediato al cambiar de dirección.",0],["wall","Pared",26,54,50,84,"Pulgar izquierdo","Pared casi instantánea en cuanto sueltas la ráfaga.",0],["crouch","Agachar",86,19,48,82,"Índice derecho","Te permite agacharte mientras sigues apuntando y disparando.",0],["scope","Mira",74,20,46,80,"Índice derecho","Abre y cierra mira con el índice sin frenar el pulgar.",0],["jump","Saltar",92,54,46,78,"Pulgar derecho","Salto táctico para esquivar balas en rush frontal.",0],["fire","Disp. D",82,72,52,80,"Pulgar derecho","Compacto para barridos limpios de mira hacia arriba.",1],["weapons","Armas",54,13,46,80,"Índice derecho","Arriba al centro-derecha para liberar las esquinas.",0]].map(([id,label,x,y,size,opacity,finger,tip,f])=>({id,label,x,y,size,opacity,finger,tip,isFire:!!f}))}
+};
+const K={m:'zeusxp_mode',n:'zeusxp_cfg_normal',x:'zeusxp_cfg_max',sn:'zeusxp_saved_normal',sx:'zeusxp_saved_max',d:'zeusxp_device_id',cd:'zeusxp_custom_devices',h:'zeusxp_hud_fingers',hc:'zeusxp_hud_custom_',dn:'zeusxp_drills_normal',dx:'zeusxp_drills_max',bn:'zeusxp_trainer_best_normal',bx:'zeusxp_trainer_best_max'};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-let tt;const toast=x=>{const e=$('#toast');e.textContent=x;e.classList.add('open');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('open'),2400)};
-const fmt=s=>`${String(Math.floor(Math.max(0,s)/60)).padStart(2,'0')}:${String(Math.max(0,s)%60).padStart(2,'0')}`;
-const getD=()=>DPI.find(d=>d[0]===S.dev)||DPI[0];
-const copy=async(t,m)=>{try{await navigator.clipboard.writeText(t);toast(m)}catch{toast('Copia manual desde el cuadro')}};
-const shareTxt=()=>{const c=S.cfg[S.m],d=getD(),dp=S.m==='max'?d[5]:d[4];return `ZEUS XP · ${META[S.m].t}\nGeneral: ${c.general}\nPunto Rojo: ${c.redDot}\nMira x2: ${c.scope2x}\nMira x4: ${c.scope4x}\nFrancotirador: ${c.sniper}\nCámara Libre: ${c.freeLook}\nBotón disparo: ${c.fireButton}% (${c.pos})\n${d[8]?'Vel. cursor':'DPI'}: ${dp} (${d[1]} ${d[2]})\nHUD: ${S.hud} dedos\nConfiguración legal · Zeus XP`;};
-const shareUrl=()=>`${location.origin}${location.pathname}?mode=${S.m}&cfg=${btoa(encodeURIComponent(JSON.stringify(S.cfg[S.m])))}`;
-const stopT=()=>{S.tm.run=0;clearInterval(S.tm.iv);S.tm.iv=null};
-const saveMode=m=>{const now=new Date().toLocaleString('es-ES',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});localStorage.setItem(m==='max'?'zx_x':'zx_n',JSON.stringify(S.cfg[m]));localStorage.setItem(m==='max'?'zx_tx':'zx_tn',now);S.ts[m]=now;renderSum();renderTop();toast(`Guardado: ${META[m].t}`)};
-function renderTop(){
-  const M=META[S.m];document.body.dataset.mode=S.m;
-  $('#heroMode').textContent=M.t;$('#modeLbl').textContent=M.t;$('#heroSub').textContent=M.d;
-  $('#sensH').textContent=`Sensibilidad · ${M.t}`;$('#sensNote').textContent=M.e;$('#trTitle').textContent=`Rutina de 10 minutos · ${M.s}`;
-  $('#btnSave').textContent=`Guardar mi configuración de ${M.s}`;
-  $('#mStat').innerHTML=`<span>Normal: ${S.ts.normal||'Base'}</span><span>MAX: ${S.ts.max||'Base'}</span>`;
-  $$('.mbtn').forEach(b=>b.classList.toggle('on',b.dataset.m===S.m));
-}
-function renderSens(){
-  const c=S.cfg[S.m];
-  $('#presets').innerHTML=Object.entries(PRES[S.m]).map(([k,[l]])=>`<button class="sbtn ${c.p===k?'on':''}" data-p="${k}">${l}</button>`).join('');
-  $$('[data-p]').forEach(b=>b.onclick=()=>{S.cfg[S.m]={...PRES[S.m][b.dataset.p][1],p:b.dataset.p};renderSens();renderSum();renderHud();});
-  $('#sliders').innerHTML=FIELDS.map(([k,l,mn,mx,sx])=>{const v=c[k],pct=(v-mn)/(mx-mn)*100;return `<div class="sl"><div class="sltop"><b>${l}</b><span class="slval tab" id="v-${k}">${v}${sx}</span></div><div class="slctl"><button class="step" data-st="-2" data-k="${k}">−</button><input type="range" min="${mn}" max="${mx}" value="${v}" style="--p:${pct}%" data-rg="${k}"><button class="step" data-st="2" data-k="${k}">+</button></div>${k==='fireButton'?`<div class="posg">${['Baja','Media','Alta'].map(p=>`<button class="pbtn ${c.pos===p?'on':''}" data-pos="${p}">${p}</button>`).join('')}</div>`:''}</div>`}).join('');
-  $$('[data-rg]').forEach(r=>r.oninput=()=>{const k=r.dataset.rg,f=FIELDS.find(x=>x[0]===k),v=+r.value;c[k]=v;c.p='';r.style.setProperty('--p',`${(v-f[2])/(f[3]-f[2])*100}%`);$(`#v-${k}`).textContent=v+f[4];renderSum();if(k==='fireButton')renderHud()});
-  $$('[data-st]').forEach(b=>b.onclick=()=>{const k=b.dataset.k,f=FIELDS.find(x=>x[0]===k);c[k]=Math.max(f[2],Math.min(f[3],c[k]+ +b.dataset.st));c.p='';renderSens();renderSum();if(k==='fireButton')renderHud()});
-  $$('[data-pos]').forEach(b=>b.onclick=()=>{c.pos=b.dataset.pos;renderSens();renderSum()});
-}
-function renderSum(){
-  const c=S.cfg[S.m],d=getD();
-  $('#sumKv').innerHTML=FIELDS.map(([k,l,,,sx])=>`<div class="kv"><span>${l}</span><strong class="tab">${c[k]}${sx}${k==='fireButton'?' · '+c.pos:''}</strong></div>`).join('')+`<div class="kv"><span>${d[8]?'Vel. cursor':'DPI'}</span><strong class="tab">${S.m==='max'?d[5]:d[4]}</strong></div>`;
-  $('#savedInfo').innerHTML=`Normal: <b>${S.ts.normal||'Sin guardar'}</b><br>MAX: <b>${S.ts.max||'Sin guardar'}</b>`;
-}
-function renderDpi(){
-  const q=S.dq.toLowerCase(),list=DPI.filter(d=>`${d[1]} ${d[2]} ${d[3]}`.toLowerCase().includes(q));
-  $('#dList').innerHTML=list.map(d=>`<button class="ditem ${d[0]===S.dev?'on':''}" data-d="${d[0]}"><div>${d[1]} · ${d[2]}<small>${d[3]}</small></div><strong class="tab">${S.m==='max'?d[5]:d[4]}${d[8]?' vel.':' DPI'}</strong></button>`).join('');
-  $$('[data-d]').forEach(b=>b.onclick=()=>{S.dev=b.dataset.d;localStorage.setItem('zx_d',S.dev);renderDpi();renderSum()});
-  const d=getD();$('#dTitle').textContent=`${d[1]} ${d[2]}`;$('#dMeta').textContent=d[8]?'Ajuste legal desde Accesibilidad iOS':`Gama ${d[3]} · Tope seguro ${d[6]} DPI`;
-  $('#dCmp').innerHTML=`<div class="dbox ${S.m==='normal'?'on':''}"><small>Free Fire Normal</small><b class="tab">${d[4]}</b></div><div class="dbox ${S.m==='max'?'on':''}"><small>Free Fire MAX</small><b class="tab">${d[5]}</b></div>`;
-  $('#dNotes').innerHTML=`<li><b>Consejo:</b> ${d[7]}</li><li><b>Diferencia:</b> ${d[8]?'Usa misma velocidad refinada y ajusta sensibilidad dentro del juego.':`En MAX sugerimos +${d[5]-d[4]} DPI sobre Normal.`}</li>`;
-}
-function renderHud(){
-  const L=HUD[S.hud];$$('[data-hud]').forEach(b=>b.classList.toggle('on',b.dataset.hud===S.hud));
-  $('#hTitle').textContent=L.t;$('#hDesc').textContent=L.d;
-  if(!L.b.some(x=>x[0]===S.hb))S.hb='fire';
-  const fsz=S.cfg[S.m].fireButton;
-  $('#hCanvas').innerHTML=`<div class="ret"></div>`+L.b.map(([id,lb,x,y,sz,op,,f])=>{const w=Math.max(32,Math.min(70,Math.round((id==='fire'?fsz:sz)*.9)));return `<button class="hb ${f?'fire':''} ${id===S.hb?'sel':''}" data-hb="${id}" style="left:${x}%;top:${y}%;width:${w}px;height:${w}px;opacity:${Math.max(.6,op/100)}">${lb}</button>`}).join('');
-  $$('[data-hb]').forEach(b=>b.onclick=()=>{S.hb=b.dataset.hb;renderHud()});
-  const sel=L.b.find(x=>x[0]===S.hb)||L.b[0];
-  $('#hDetail').innerHTML=`<div class="kick">${META[S.m].t} · ${S.hud} dedos</div><h3 style="font-family:var(--fd);font-size:1.65rem">${sel[1]}</h3><div class="kv"><span>Dedo</span><b>${sel[6]}</b></div><div class="kv"><span>Tamaño</span><b class="tab">${sel[0]==='fire'?fsz:sel[4]}%</b></div><div class="kv"><span>Opacidad</span><b class="tab">${sel[5]}%</b></div><p style="margin-top:10px;font-size:.86rem;color:var(--in2)">${sel[7]}</p>`;
-}
-function updT(){const cur=TR[S.m][S.tm.i],rat=(cur[2]-S.tm.rem)/cur[2];$('#tDig').textContent=fmt(S.tm.rem);$('#rp').style.strokeDashoffset=String(578.05*(1-rat))}
-function renderTr(){
-  const R=TR[S.m],dn=S.done[S.m];$('#tPh').textContent=R[S.tm.i][1];$('#tGo').textContent=S.tm.run?'Pausar rutina':'Iniciar ejercicio';
-  $('#trDone').textContent=`${dn.size}/${R.length} completados`;updT();
-  $('#drills').innerHTML=R.map(([id,t,sec,d,c],i)=>`<div class="dr ${i===S.tm.i?'cur':''}"><button class="dck ${dn.has(id)?'done':''}" data-ck="${id}">${dn.has(id)?'✓':i+1}</button><div><button class="dt" data-sel="${i}">${t}</button><p>${d}</p><small>${c}</small></div><span class="tab">${sec/60}:00</span></div>`).join('');
-  $$('[data-ck]').forEach(b=>b.onclick=()=>{const id=b.dataset.ck;dn.has(id)?dn.delete(id):dn.add(id);localStorage.setItem(S.m==='max'?'zx_dx':'zx_dn',JSON.stringify([...dn]));renderTr()});
-  $$('[data-sel]').forEach(b=>b.onclick=()=>{stopT();S.tm.i=+b.dataset.sel;S.tm.rem=R[S.tm.i][2];renderTr()});
-}
-function renderTips(){
-  $$('[data-tf]').forEach(b=>b.classList.toggle('on',b.dataset.tf===S.tf));
-  $('#tips').innerHTML=TIPS.filter(t=>S.tf==='all'||t[0]===S.tf).map(t=>`<div class="tcard2"><div class="kick">${t[1]} · ${META[S.m].s}</div><h3>${t[2]}</h3><p>${t[3]}</p><div class="tm"><b>En ${META[S.m].t}:</b> ${S.m==='max'?t[5]:t[4]}</div></div>`).join('');
-}
-function renderAll(){renderTop();renderSens();renderSum();renderDpi();renderHud();renderTr();renderTips()}
-$$('.mbtn').forEach(b=>b.onclick=()=>{if(b.dataset.m===S.m)return;stopT();S.m=b.dataset.m;localStorage.setItem('zx_m',S.m);S.tm.i=0;S.tm.rem=TR[S.m][0][2];renderAll();toast(`Modo ${META[S.m].t}`)});
-$('#btnSave').onclick=()=>saveMode(S.m);
-$('#btnSaveOther').onclick=()=>saveMode(S.m==='normal'?'max':'normal');
-$('#btnReset').onclick=()=>{S.cfg[S.m]={...DEF[S.m]};renderSens();renderSum();renderHud();toast('Valores base restaurados')};
-$('#dSearch').oninput=e=>{S.dq=e.target.value;renderDpi()};
-$$('[data-hud]').forEach(b=>b.onclick=()=>{S.hud=b.dataset.hud;localStorage.setItem('zx_h',S.hud);renderHud()});
-$('#btnCopyHud').onclick=()=>copy(`HUD ${S.hud} dedos (${META[S.m].t})\n`+HUD[S.hud].b.map(x=>`- ${x[1]}: ${x[0]==='fire'?S.cfg[S.m].fireButton:x[4]}% (${x[6]})`).join('\n'),'HUD copiado');
-$('#tGo').onclick=()=>{if(S.tm.run){stopT();renderTr();return}if(S.tm.rem<=0){S.tm.i=0;S.tm.rem=TR[S.m][0][2]}S.tm.run=1;S.tm.iv=setInterval(()=>{S.tm.rem--;if(S.tm.rem<=0){const R=TR[S.m];S.done[S.m].add(R[S.tm.i][0]);localStorage.setItem(S.m==='max'?'zx_dx':'zx_dn',JSON.stringify([...S.done[S.m]]));if(S.tm.i<R.length-1){S.tm.i++;S.tm.rem=R[S.tm.i][2];toast('Siguiente: '+R[S.tm.i][1])}else{stopT();S.tm.rem=0;toast('¡Rutina de 10 minutos completada!')}renderTr()}else updT()},1000);renderTr()};
-$('#tNext').onclick=()=>{stopT();const R=TR[S.m];S.tm.i=(S.tm.i+1)%R.length;S.tm.rem=R[S.tm.i][2];renderTr()};
-$('#tRst').onclick=()=>{stopT();S.tm.i=0;S.tm.rem=TR[S.m][0][2];S.done[S.m].clear();localStorage.setItem(S.m==='max'?'zx_dx':'zx_dn','[]');renderTr()};
-$$('[data-tf]').forEach(b=>b.onclick=()=>{S.tf=b.dataset.tf;renderTips()});
-const openS=()=>{$('#mTxt').value=shareTxt();$('#modal').classList.add('open')};
-$('#btnShare').onclick=openS;$('#btnShareTop').onclick=openS;
-$('#mClose').onclick=()=>$('#modal').classList.remove('open');
-$('#modal').onclick=e=>{if(e.target.id==='modal')$('#modal').classList.remove('open')};
-$('#mCopy').onclick=()=>copy(shareTxt(),'Sensibilidad copiada');
-$('#mLink').onclick=()=>copy(shareUrl(),'Enlace copiado');
-$('#mNat').onclick=async()=>{if(navigator.share){try{await navigator.share({title:'Zeus XP',text:shareTxt(),url:shareUrl()});return}catch{}}copy(shareTxt()+'\n\n'+shareUrl(),'Copiado para compartir')};
-S.tm.rem=TR[S.m][0][2];renderAll();
+const rJ=(k,f)=>{try{const r=localStorage.getItem(k);return r?{...f,...JSON.parse(r)}:{...f}}catch{return{...f}}};
+const rA=k=>{try{const p=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(p)?p:[]}catch{return[]}};
+const clH=f=>(HUDS[f]||HUDS[2]).buttons.map(b=>({...b}));
+const ldH=f=>{try{const p=JSON.parse(localStorage.getItem(K.hc+f)||'null');if(Array.isArray(p)&&p.length)return p}catch{}return clH(f)};
+const fDt=i=>{if(!i)return'Sin guardar aún';try{return new Date(i).toLocaleString('es-ES',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})}catch{return'Guardado'}};
+const fCl=s=>{s=Math.max(0,Math.floor(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S={mode:localStorage.getItem(K.m)==='max'?'max':'normal',cfg:{normal:rJ(K.n,DEF.normal),max:rJ(K.x,DEF.max)},sa:{normal:localStorage.getItem(K.sn)||'',max:localStorage.getItem(K.sx)||''},cDev:rA(K.cd),dId:localStorage.getItem(K.d)||'samsung-a11',dq:'',hf:['2','3','4'].includes(localStorage.getItem(K.h))?localStorage.getItem(K.h):'2',hb:{2:ldH('2'),3:ldH('3'),4:ldH('4')},sHb:'fire',wf:'all',tf:'all',dd:{normal:new Set(rA(K.dn)),max:new Set(rA(K.dx))},tm:{on:false,id:null,i:0,rem:RTNS.normal[0].durationSec,snd:true},tr:{on:false,t:30,id:null,h:0,s:0,at:0,rx:[],best:{normal:+localStorage.getItem(K.bn)||0,max:+localStorage.getItem(K.bx)||0}},tt:null};
+const allD=()=>[...S.cDev,...DEVS];
+const getD=()=>allD().find(d=>d.id===S.dId)||DEVS[0];
+const gC=()=>S.cfg[S.mode],gR=()=>RTNS[S.mode],gH=()=>S.hb[S.hf]||S.hb[2];
+function toast(t){const e=$('#toast');if(!e)return;e.textContent=t;e.classList.add('on');clearTimeout(S.tt);S.tt=setTimeout(()=>e.classList.remove('on'),2500)}
+function beep(f){if(!S.tm.snd)return;try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=new C(),o=c.createOscillator(),g=c.createGain();o.frequency.value=f||(S.mode==='max'?740:620);g.gain.setValueAtTime(.06,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+.17);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.19)}catch{}}
+async function copy(t,m){try{if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(t);else{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}toast(m)}catch{toast('No se pudo copiar automáticamente')}}
+function hydrate(){try{const p=new URLSearchParams(location.search),sm=p.get('mode'),en=p.get('cfg');if((sm==='normal'||sm==='max')&&en){const d=JSON.parse(decodeURIComponent(atob(en))),cl={...DEF[sm]};FLD.forEach(([k,,,mn,mx])=>{const v=+d[k];if(Number.isFinite(v))cl[k]=Math.max(mn,Math.min(mx,Math.round(v)))});if(['Baja','Media','Alta'].includes(d.firePosition))cl.firePosition=d.firePosition;cl.preset='custom';S.mode=sm;S.cfg[sm]=cl;if(d.deviceId&&allD().some(x=>x.id===d.deviceId))S.dId=d.deviceId;if(['2','3','4'].includes(String(d.hudFingers)))S.hf=String(d.hudFingers);history.replaceState({},'',location.pathname+location.hash);setTimeout(()=>toast('Configuración cargada desde enlace'),200)}}catch{}}
+function svCfg(m){const k=m==='max'?K.x:K.n,tk=m==='max'?K.sx:K.sn,iso=new Date().toISOString();localStorage.setItem(k,JSON.stringify(S.cfg[m]));localStorage.setItem(tk,iso);S.sa[m]=iso;rSum();rMS();toast('Configuración de '+META[m].title+' guardada')}
+function setM(m){if(m!=='normal'&&m!=='max'||S.mode===m)return;stopT();stopTr(1);S.mode=m;localStorage.setItem(K.m,m);S.tm.i=0;S.tm.rem=gR()[0].durationSec;rAll();toast('Modo cambiado a '+META[m].title)}
+function rMS(){$('#mStat').innerHTML='<span>Normal: '+(S.sa.normal?fDt(S.sa.normal):'Predeterminada')+'</span><span>MAX: '+(S.sa.max?fDt(S.sa.max):'Predeterminada')+'</span>'}
+function rMode(){const m=META[S.mode];document.body.dataset.mode=S.mode;$('#hMode').textContent=m.title;$('#mLbl').textContent=m.title;$('#hSub').textContent=m.tag;$('#sNote').textContent=m.note;$('#sHead').textContent='Sensibilidad para '+m.title;$('#rHead').textContent='Rutina de 10 minutos · '+m.title;$('#svBtn').textContent='Guardar mi configuración de '+m.short;$$('.mb').forEach(b=>{const a=b.dataset.t===S.mode;b.classList.toggle('on',a);b.setAttribute('aria-pressed',a)});rMS()}
+function rPre(){const c=gC(),p=PRE[S.mode];$('#preGrp').innerHTML=Object.entries(p).map(([id,a])=>'<button type="button" class="sb '+(c.preset===id?'on':'')+'" data-p="'+id+'">'+a[0]+'</button>').join('');$$('[data-p]').forEach(b=>b.onclick=()=>{const a=p[b.dataset.p];S.cfg[S.mode]={general:a[1],redDot:a[2],scope2x:a[3],scope4x:a[4],sniper:a[5],freeLook:a[6],fireButton:a[7],firePosition:a[8],preset:b.dataset.p};rPre();rSl();rSum();rHud();toast('Perfil "'+a[0]+'" aplicado')})}
+function rSl(){const c=gC();$('#slList').innerHTML=FLD.map(([k,l,h,mn,mx,sf])=>{const v=+c[k],p=((v-mn)/(mx-mn))*100,ex=k==='fireButton'?'<div class="fpg">'+['Baja','Media','Alta'].map(o=>'<button type="button" class="fpb '+(c.firePosition===o?'on':'')+'" data-fp="'+o+'">Posición '+o+'</button>').join('')+'</div>':'';return'<div class="sr"><div class="st2"><div><span class="sn">'+l+'</span><span class="sh2">'+h+'</span></div><span class="sv tab" id="v-'+k+'">'+v+sf+'</span></div><div class="sc"><button type="button" class="stbtn" data-st="-2" data-f="'+k+'">−</button><input type="range" class="rg" min="'+mn+'" max="'+mx+'" value="'+v+'" style="--p:'+p.toFixed(1)+'%" data-rg="'+k+'"/><button type="button" class="stbtn" data-st="2" data-f="'+k+'">+</button></div>'+ex+'</div>'}).join('');
+$$('[data-rg]').forEach(i=>i.oninput=()=>{const k=i.dataset.rg,f=FLD.find(x=>x[0]===k),v=+i.value;S.cfg[S.mode][k]=v;S.cfg[S.mode].preset='custom';i.style.setProperty('--p',(((v-f[3])/(f[4]-f[3]))*100).toFixed(1)+'%');$('#v-'+k).textContent=v+f[5];rPre();rSum();if(k==='fireButton'){const fb=gH().find(b=>b.id==='fire');if(fb)fb.size=v;rHud()}});
+$$('[data-st]').forEach(b=>b.onclick=()=>{const k=b.dataset.f,f=FLD.find(x=>x[0]===k),v=Math.max(f[3],Math.min(f[4],+S.cfg[S.mode][k]+ +b.dataset.st));S.cfg[S.mode][k]=v;S.cfg[S.mode].preset='custom';if(k==='fireButton'){const fb=gH().find(b=>b.id==='fire');if(fb)fb.size=v}rPre();rSl();rSum();if(k==='fireButton')rHud()});
+$$('[data-fp]').forEach(b=>b.onclick=()=>{S.cfg[S.mode].firePosition=b.dataset.fp;rSl();rSum()})}
+function rSum(){const c=gC(),d=getD(),dpi=S.mode==='max'?d.maxDpi:d.normalDpi;$('#sumKv').innerHTML=[['Juego activo',META[S.mode].title],['Equipo elegido',esc(d.brand+' '+d.model)],['General',c.general],['Punto Rojo',c.redDot],['Mira x2',c.scope2x],['Mira x4',c.scope4x],['Francotirador',c.sniper],['Cámara Libre',c.freeLook],['Botón disparo',c.fireButton+'% · '+c.firePosition],[d.isIOS?'Velocidad cursor':'DPI sugerido',dpi]].map(([a,b])=>'<div class="kvr"><span>'+a+'</span><strong class="tab" style="text-align:right">'+b+'</strong></div>').join('');$('#svTs').innerHTML='<span>Normal guardado: <strong>'+fDt(S.sa.normal)+'</strong></span><span>MAX guardado: <strong>'+fDt(S.sa.max)+'</strong></span>'}
+function rDpi(){const q=S.dq.trim().toLowerCase(),ls=allD().filter(d=>(d.brand+' '+d.model+' '+d.tier).toLowerCase().includes(q));$('#dList').innerHTML=ls.length?ls.map(d=>{const v=S.mode==='max'?d.maxDpi:d.normalDpi;return'<div class="di '+(d.id===S.dId?'on':'')+'"><button type="button" data-dv="'+esc(d.id)+'" style="flex:1;text-align:left"><div class="din">'+esc(d.brand)+' · '+esc(d.model)+'</div><div class="dim">'+esc(d.tier)+(d.custom?' · Tuyo':d.isIOS?' · Cursor':' · Base '+d.nativeDpi)+'</div></button><div style="display:flex;align-items:center;gap:7px"><span class="did tab">'+v+(d.isIOS?' vel.':' DPI')+'</span>'+(d.custom?'<button type="button" class="dx" data-dd="'+esc(d.id)+'">×</button>':'')+'</div></div>'}).join(''):'<p style="padding:14px 6px;color:var(--im);font-size:.88rem">No se encontró. Agrégalo abajo con "+ Agregar mi propio dispositivo".</p>';
+$$('[data-dv]').forEach(b=>b.onclick=()=>{S.dId=b.dataset.dv;localStorage.setItem(K.d,S.dId);rDpi();rSum()});
+$$('[data-dd]').forEach(b=>b.onclick=e=>{e.stopPropagation();S.cDev=S.cDev.filter(x=>x.id!==b.dataset.dd);localStorage.setItem(K.cd,JSON.stringify(S.cDev));if(S.dId===b.dataset.dd){S.dId='samsung-a11';localStorage.setItem(K.d,S.dId)}rDpi();rSum();toast('Dispositivo eliminado')});
+const d=getD(),u=d.isIOS?'Vel. cursor':'DPI',df=d.maxDpi-d.normalDpi;$('#dTit').textContent=d.brand+' '+d.model;$('#dMet').textContent=d.isIOS?d.tier+' · Configuración legal desde Accesibilidad':d.tier+' · Base aprox. '+(d.nativeDpi||360)+' · Tope seguro '+d.maxSafe+' DPI';
+$('#dCmp').innerHTML='<div class="dbox '+(S.mode==='normal'?'on':'')+'"><div class="dbl">Free Fire Normal</div><div class="dbn tab">'+d.normalDpi+'</div><div class="dbs">'+u+' recomendado</div></div><div class="dbox '+(S.mode==='max'?'on':'')+'"><div class="dbl">Free Fire MAX</div><div class="dbn tab">'+d.maxDpi+'</div><div class="dbs">'+u+' recomendado</div></div>';
+$('#dNot').innerHTML='<li><strong>Consejo:</strong> '+esc(d.pointerTip)+'</li><li><strong>Normal vs MAX:</strong> '+(d.isIOS?'Usa velocidad refinada en ambos y ajusta dentro del juego.':'En MAX se sugiere '+(df>=0?'+':'')+df+' DPI respecto a Normal.')+'</li><li><strong>Seguridad:</strong> '+(d.isIOS?'No modifica archivos ni requiere apps externas.':'No superes '+d.maxSafe+' DPI en Opciones de desarrollador.')+'</li>'}
+const svH=(f=S.hf)=>localStorage.setItem(K.hc+f,JSON.stringify(S.hb[f]));
+function rHIns(){const l=HUDS[S.hf]||HUDS[2],bs=gH(),s=bs.find(b=>b.id===S.sHb)||bs[0];$('#hDet').innerHTML='<div class="kk">'+META[S.mode].title+' · '+l.label+'</div><h3 style="font-family:var(--fd);font-size:1.6rem;margin-top:3px">'+s.label+'</h3><div class="kv"><div class="kvr"><span>Dedo</span><strong>'+s.finger+'</strong></div><div class="kvr"><span>Tamaño</span><strong class="tab" id="hSzT">'+s.size+'%</strong></div><div class="kvr"><span>Transparencia</span><strong class="tab" id="hOpT">'+s.opacity+'%</strong></div><div class="kvr"><span>Posición X/Y</span><strong class="tab">'+s.x+'% / '+s.y+'%</strong></div></div><p style="margin-top:10px;font-size:.86rem;color:var(--is)">'+s.tip+'</p>';
+const sp=((s.size-30)/60)*100,op=((s.opacity-20)/80)*100;$('#hSl').innerHTML='<div><div class="hmh"><span>Tamaño de '+s.label+'</span><strong class="tab">'+s.size+'%</strong></div><input type="range" class="rg" id="hSz" min="30" max="90" value="'+s.size+'" style="--p:'+sp.toFixed(1)+'%"/></div><div><div class="hmh"><span>Transparencia</span><strong class="tab">'+s.opacity+'%</strong></div><input type="range" class="rg" id="hOp" min="20" max="100" value="'+s.opacity+'" style="--p:'+op.toFixed(1)+'%"/></div>';
+$('#hSz').oninput=e=>{const v=+e.target.value;s.size=v;if(s.id==='fire'){S.cfg[S.mode].fireButton=Math.max(35,Math.min(85,v));rSum()}e.target.style.setProperty('--p',((v-30)/60*100)+'%');const n=$('[data-hb="'+s.id+'"]');if(n){const px=Math.max(34,Math.min(76,Math.round(v*.92)));n.style.width=n.style.height=px+'px'}$('#hSzT').textContent=v+'%';e.target.previousElementSibling.querySelector('strong').textContent=v+'%';svH()};
+$('#hOp').oninput=e=>{const v=+e.target.value;s.opacity=v;e.target.style.setProperty('--p',((v-20)/80*100)+'%');const n=$('[data-hb="'+s.id+'"]');if(n)n.style.opacity=Math.max(.55,v/100).toFixed(2);$('#hOpT').textContent=v+'%';e.target.previousElementSibling.querySelector('strong').textContent=v+'%';svH()}}
+function rHud(){const l=HUDS[S.hf]||HUDS[2],bs=gH();$$('[data-ht]').forEach(b=>b.classList.toggle('on',b.dataset.ht===S.hf));$('#hTit').textContent=l.title;$('#hDsc').textContent=l.desc;if(!bs.some(b=>b.id===S.sHb))S.sHb=(bs.find(b=>b.isFire)||bs[0]).id;const cv=$('#hCvs');cv.innerHTML='<div class="hret"></div>'+bs.map(b=>{const px=Math.max(34,Math.min(76,Math.round(b.size*.92)));return'<button type="button" class="hbnode '+(b.isFire?'fire ':'')+(b.id===S.sHb?'on':'')+'" data-hb="'+b.id+'" style="left:'+b.x+'%;top:'+b.y+'%;width:'+px+'px;height:'+px+'px;opacity:'+Math.max(.55,b.opacity/100).toFixed(2)+'">'+b.label+'</button>'}).join('');
+cv.querySelectorAll('[data-hb]').forEach(el=>el.onpointerdown=e=>{const id=el.dataset.hb,tb=bs.find(x=>x.id===id);if(!tb)return;S.sHb=id;const r=cv.getBoundingClientRect();el.setPointerCapture(e.pointerId);el.classList.add('dr');let mv=0;const om=ev=>{mv=1;tb.x=Math.round(Math.max(6,Math.min(94,((ev.clientX-r.left)/r.width)*100)));tb.y=Math.round(Math.max(10,Math.min(90,((ev.clientY-r.top)/r.height)*100)));el.style.left=tb.x+'%';el.style.top=tb.y+'%';rHIns()};const ou=()=>{el.classList.remove('dr');el.removeEventListener('pointermove',om);el.removeEventListener('pointerup',ou);el.removeEventListener('pointercancel',ou);if(mv){svH();toast(tb.label+' movido y guardado')}rHud()};el.addEventListener('pointermove',om);el.addEventListener('pointerup',ou);el.addEventListener('pointercancel',ou)});rHIns()}
+const pDr=()=>localStorage.setItem(S.mode==='max'?K.dx:K.dn,JSON.stringify([...S.dd[S.mode]]));
+function stopT(){S.tm.on=false;if(S.tm.id){clearInterval(S.tm.id);S.tm.id=null}}
+function uTm(){const c=gR()[S.tm.i]||gR()[0],rat=Math.min(1,Math.max(0,c.durationSec-S.tm.rem)/c.durationSec);$('#tDig').textContent=fCl(S.tm.rem);$('#rProg').style.strokeDashoffset=String(2*Math.PI*92*(1-rat))}
+function rTrn(){const rt=gR(),c=rt[S.tm.i]||rt[0],dn=S.dd[S.mode];$('#tPh').textContent=c.title;$('#tTog').textContent=S.tm.on?'Pausar rutina':'Iniciar ejercicio';$('#tSnd').textContent=S.tm.snd?'Sonido activo':'Silenciado';$('#dDone').textContent=dn.size+' de '+rt.length+' ejercicios completados';uTm();$('#drList').innerHTML=rt.map((d,i)=>'<div class="drrow '+(i===S.tm.i?'cur':'')+'"><button type="button" class="drck '+(dn.has(d.id)?'on':'')+'" data-dk="'+d.id+'">'+(dn.has(d.id)?'✓':i+1)+'</button><div><button type="button" class="drt" data-ds="'+i+'">'+d.title+'</button><p class="drd">'+d.desc+'</p><p class="drc">'+d.cue+'</p></div><span class="tab" style="font-size:.86rem;font-weight:700">'+Math.round(d.durationSec/60)+':00</span></div>').join('');
+$$('[data-dk]').forEach(b=>b.onclick=()=>{const id=b.dataset.dk;dn.has(id)?dn.delete(id):dn.add(id);pDr();rTrn()});
+$$('[data-ds]').forEach(b=>b.onclick=()=>{stopT();S.tm.i=+b.dataset.ds;S.tm.rem=gR()[S.tm.i].durationSec;rTrn()})}
+function startT(){if(S.tm.on)return;S.tm.on=true;S.tm.id=setInterval(()=>{S.tm.rem--;if(S.tm.rem<=0){const rt=gR();S.dd[S.mode].add(rt[S.tm.i].id);pDr();beep();if(S.tm.i<rt.length-1){S.tm.i++;S.tm.rem=rt[S.tm.i].durationSec;toast('Siguiente: '+rt[S.tm.i].title)}else{stopT();S.tm.rem=0;toast('Rutina completada en '+META[S.mode].title)}rTrn()}else uTm()},1000);rTrn()}
+function rTrS(){const a=S.tr.rx.length?Math.round(S.tr.rx.reduce((x,y)=>x+y,0)/S.tr.rx.length):0;$('#trH').textContent=S.tr.h;$('#trS').textContent=S.tr.s;$('#trA').textContent=a+' ms';$('#trB').textContent=S.tr.best[S.mode];$('#trStart').textContent=S.tr.on?'Tiempo: '+S.tr.t+'s':'Empezar ronda'}
+function spTg(){const t=$('#trTg');t.style.left=Math.round(12+Math.random()*76)+'%';t.style.top=Math.round(16+Math.random()*68)+'%';t.hidden=false;S.tr.at=performance.now()}
+function stopTr(si){S.tr.on=false;if(S.tr.id){clearInterval(S.tr.id);S.tr.id=null}$('#trTg').hidden=true;const ov=$('#trOv');ov.hidden=false;if(!si){if(S.tr.h>S.tr.best[S.mode]){S.tr.best[S.mode]=S.tr.h;localStorage.setItem(S.mode==='max'?K.bx:K.bn,String(S.tr.h));$('#trOT').textContent='¡Nuevo récord: '+S.tr.h+' aciertos!'}else $('#trOT').textContent='Ronda terminada · '+S.tr.h+' aciertos';const a=S.tr.rx.length?Math.round(S.tr.rx.reduce((x,y)=>x+y,0)/S.tr.rx.length):0;$('#trOD').textContent='Reacción promedio: '+a+' ms en '+META[S.mode].title}else{$('#trOT').textContent='Listo para practicar';$('#trOD').textContent='Ronda de 30 segundos. Cada acierto cambia el blanco al instante.'}rTrS()}
+function startTr(){stopTr(1);S.tr.on=true;S.tr.t=30;S.tr.h=0;S.tr.s=0;S.tr.rx=[];$('#trOv').hidden=true;spTg();rTrS();S.tr.id=setInterval(()=>{S.tr.t--;if(S.tr.t<=0){beep(880);stopTr(0)}else rTrS()},1000)}
+function rWpns(){$$('[data-wf]').forEach(b=>b.classList.toggle('on',b.dataset.wf===S.wf));const ls=S.wf==='all'?WPNS:WPNS.filter(w=>w.type===S.wf);$('#wGrid').innerHTML=ls.map(w=>'<article class="wc"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="font-family:var(--fd);font-size:1.5rem">'+w.name+'</h3><span style="font-size:.75rem;color:var(--as);font-weight:700">'+w.typeLabel+'</span></div><div class="rbox"><svg viewBox="0 0 100 96" width="110" height="80"><line x1="15" y1="80" x2="85" y2="80" stroke="rgba(148,163,184,.2)"/><line x1="50" y1="12" x2="50" y2="86" stroke="rgba(148,163,184,.2)" stroke-dasharray="3 3"/><path d="'+w.path+'" fill="none" stroke="var(--as)" stroke-width="3.2" stroke-linecap="round"/><circle cx="50" cy="18" r="4" fill="#ef4444"/></svg></div><div style="font-size:.78rem;color:var(--im)">'+w.range+' · Ráfaga: '+w.burst+'</div><div style="font-size:.85rem;font-weight:700">'+w.dragLabel+'</div><p style="margin-top:auto;padding-top:9px;border-top:1px solid var(--bd);font-size:.83rem;color:var(--is)"><strong>'+META[S.mode].short+':</strong> '+(S.mode==='max'?w.max:w.normal)+'</p></article>').join('')}
+function rTips(){$$('[data-tf]').forEach(b=>b.classList.toggle('on',b.dataset.tf===S.tf));const ls=S.tf==='all'?TIPS:TIPS.filter(t=>t.category===S.tf);$('#tGrid').innerHTML=ls.map(t=>'<article class="tipc"><div style="font-size:.76rem;color:var(--as);font-weight:700">'+t.categoryLabel+' · '+META[S.mode].short+'</div><h3 style="font-family:var(--fd);font-size:1.4rem;line-height:1.1">'+t.title+'</h3><p style="font-size:.88rem;color:var(--is)">'+t.body+'</p><div style="margin-top:auto;padding-top:10px;border-top:1px solid var(--bd);font-size:.82rem;color:var(--im)"><strong>En '+META[S.mode].title+':</strong> '+(S.mode==='max'?t.max:t.normal)+'</div></article>').join('')}
+function shTxt(){const c=gC(),d=getD();return['ZEUS XP · '+META[S.mode].title,'────────────────────','Equipo: '+d.brand+' '+d.model,'General: '+c.general,'Punto Rojo: '+c.redDot,'Mira x2: '+c.scope2x,'Mira x4: '+c.scope4x,'Mira Francotirador: '+c.sniper,'Cámara Libre: '+c.freeLook,'Botón disparo: '+c.fireButton+'% ('+c.firePosition+')',(d.isIOS?'Velocidad cursor':'DPI sugerido')+': '+(S.mode==='max'?d.maxDpi:d.normalDpi),'HUD: '+S.hf+' dedos','────────────────────','Configuración legal · Zeus XP'].join('\n')}
+function shUrl(){const c=gC();return location.origin+location.pathname+'?mode='+S.mode+'&cfg='+btoa(encodeURIComponent(JSON.stringify({...c,deviceId:S.dId,hudFingers:S.hf})))}
+const rAll=()=>{rMode();rPre();rSl();rSum();rDpi();rHud();rTrn();rTrS();rWpns();rTips()};
+$$('.mb').forEach(b=>b.onclick=()=>setM(b.dataset.t));
+$('#svBtn').onclick=()=>svCfg(S.mode);
+$('#svOth').onclick=()=>svCfg(S.mode==='normal'?'max':'normal');
+$('#rsBtn').onclick=()=>{S.cfg[S.mode]={...DEF[S.mode]};rPre();rSl();rSum();rHud();toast('Restablecido a valores base')};
+$('#dSrc').oninput=e=>{S.dq=e.target.value;rDpi()};
+$('#addF').onsubmit=e=>{e.preventDefault();const br=$('#nBr').value.trim(),md=$('#nMd').value.trim(),tr=$('#nTr').value,ms=Math.max(100,Math.min(1200,+$('#nMx').value||720)),dn=Math.max(100,Math.min(1200,+$('#nDn').value||640)),dm=Math.max(100,Math.min(1200,+$('#nDm').value||690));if(!br||!md)return;const en={id:'custom-'+Date.now(),brand:br,model:md,tier:tr,normalDpi:dn,maxDpi:dm,nativeDpi:tr==='iOS'?0:360,maxSafe:ms,isIOS:tr==='iOS',custom:1,pointerTip:'Equipo personalizado guardado en este navegador. Ajusta tu DPI de 20 en 20.'};S.cDev.unshift(en);localStorage.setItem(K.cd,JSON.stringify(S.cDev));S.dId=en.id;localStorage.setItem(K.d,en.id);e.target.reset();$('#nMx').value='720';$('#nDn').value='640';$('#nDm').value='690';$('#addDet').open=false;rDpi();rSum();toast(br+' '+md+' agregado y seleccionado')};
+$$('[data-ht]').forEach(b=>b.onclick=()=>{S.hf=b.dataset.ht;localStorage.setItem(K.h,S.hf);rHud()});
+$('#svHud').onclick=()=>{svH();toast('HUD de '+S.hf+' dedos guardado')};
+$('#rsHud').onclick=()=>{S.hb[S.hf]=clH(S.hf);localStorage.removeItem(K.hc+S.hf);rHud();toast('HUD restablecido')};
+$('#cpHud').onclick=()=>copy(['ZEUS XP · HUD '+S.hf+' dedos ('+META[S.mode].title+')',...gH().map(b=>'- '+b.label+': '+b.size+'% · Op '+b.opacity+'% · X:'+b.x+'% Y:'+b.y+'% · '+b.finger)].join('\n'),'HUD copiado');
+$('#tTog').onclick=()=>{if(S.tm.on){stopT();rTrn()}else{if(S.tm.rem<=0){S.tm.i=0;S.tm.rem=gR()[0].durationSec}startT()}};
+$('#tNxt').onclick=()=>{stopT();S.tm.i=(S.tm.i+1)%gR().length;S.tm.rem=gR()[S.tm.i].durationSec;rTrn()};
+$('#tRst').onclick=()=>{stopT();S.tm.i=0;S.tm.rem=gR()[0].durationSec;S.dd[S.mode].clear();pDr();rTrn();toast('Rutina reiniciada')};
+$('#tSnd').onclick=()=>{S.tm.snd=!S.tm.snd;rTrn()};
+$('#trStart').onclick=$('#trOB').onclick=startTr;
+$('#trTg').onpointerdown=e=>{e.stopPropagation();if(!S.tr.on)return;S.tr.rx.push(Math.max(80,Math.round(performance.now()-S.tr.at)));S.tr.h++;S.tr.s++;beep(680);spTg();rTrS()};
+$('#trBd').onpointerdown=e=>{if(S.tr.on&&e.target.id==='trBd'){S.tr.s=0;rTrS()}};
+$$('[data-wf]').forEach(b=>b.onclick=()=>{S.wf=b.dataset.wf;rWpns()});
+$$('[data-tf]').forEach(b=>b.onclick=()=>{S.tf=b.dataset.tf;rTips()});
+const oSh=()=>{$('#shPrev').value=shTxt();$('#shMod').classList.add('on');$('#shMod').setAttribute('aria-hidden','false')},cSh=()=>{$('#shMod').classList.remove('on');$('#shMod').setAttribute('aria-hidden','true')};
+$('#shBtn').onclick=$('#shMain').onclick=oSh;$('#clSh').onclick=cSh;$('#shMod').onclick=e=>{if(e.target.id==='shMod')cSh()};
+$('#cpTx').onclick=()=>copy(shTxt(),'Sensibilidad copiada');
+$('#cpLk').onclick=()=>copy(shUrl(),'Enlace copiado');
+$('#natSh').onclick=async()=>{const t=shTxt(),u=shUrl();if(navigator.share){try{await navigator.share({title:'Zeus XP',text:t,url:u});return}catch{}}copy(t+'\n\n'+u,'Copiado para compartir')};
+document.onkeydown=e=>{if(e.key==='Escape')cSh()};
+if('IntersectionObserver' in window){const nl=$$('[data-nav]'),ss=['sensibilidad','dpi','hud','entrenamiento','consejos'].map(i=>$('#'+i)).filter(Boolean);const ob=new IntersectionObserver(es=>{const v=es.find(x=>x.isIntersecting);if(v)nl.forEach(a=>a.classList.toggle('on',a.dataset.nav===v.target.id))},{rootMargin:'-25% 0px -60% 0px',threshold:.05});ss.forEach(s=>ob.observe(s))}
+hydrate();S.tm.rem=gR()[0].durationSec;rAll();
 </script>
 </body>
 </html>
